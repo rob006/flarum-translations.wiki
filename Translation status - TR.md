@@ -1,5 +1,3 @@
-
-
 | Extension | Downloads total | Downloads monthly | Downloads daily | Status |
 | --- | :---: | :---: | :---: | --- |
 | [flarum/flags](https://github.com/flarum/flags) | [47517](https://packagist.org/packages/flarum/flags/stats) | [3109](https://packagist.org/packages/flarum/flags/stats) | [101](https://packagist.org/packages/flarum/flags/stats) | ![Translation status](https://img.shields.io/badge/translated-disabled-inactive.svg) |
@@ -151,4 +149,3 @@
 | [migratetoflarum/itemlist-order](https://github.com/migratetoflarum/itemlist-order) | [77](https://packagist.org/packages/migratetoflarum/itemlist-order/stats) | [0](https://packagist.org/packages/migratetoflarum/itemlist-order/stats) | [0](https://packagist.org/packages/migratetoflarum/itemlist-order/stats) | ![Translation status](https://img.shields.io/badge/translated-disabled-inactive.svg) |
 | [clarkwinkelmann/flarum-ext-carving-contest](https://github.com/clarkwinkelmann/flarum-ext-carving-contest) | [7](https://packagist.org/packages/clarkwinkelmann/flarum-ext-carving-contest/stats) | [0](https://packagist.org/packages/clarkwinkelmann/flarum-ext-carving-contest/stats) | [0](https://packagist.org/packages/clarkwinkelmann/flarum-ext-carving-contest/stats) | ![Translation status](https://img.shields.io/badge/translated-disabled-inactive.svg) |
 | [dem13n/auth-odnoklassniki](https://github.com/Dem13n/auth-odnoklassniki) | [6](https://packagist.org/packages/dem13n/auth-odnoklassniki/stats) | [0](https://packagist.org/packages/dem13n/auth-odnoklassniki/stats) | [0](https://packagist.org/packages/dem13n/auth-odnoklassniki/stats) | ![Translation status](https://img.shields.io/badge/translated-disabled-inactive.svg) |
-
