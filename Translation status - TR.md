@@ -1,151 +1,1059 @@
-| Extension | Downloads total | Downloads monthly | Downloads daily | Status |
-| --- | :---: | :---: | :---: | --- |
-| [flarum/flags](https://github.com/flarum/flags) | [47517](https://packagist.org/packages/flarum/flags/stats) | [3109](https://packagist.org/packages/flarum/flags/stats) | [101](https://packagist.org/packages/flarum/flags/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-flags/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-flags/tr/) |
-| [flarum/markdown](https://github.com/flarum/markdown) | [45277](https://packagist.org/packages/flarum/markdown/stats) | [2987](https://packagist.org/packages/flarum/markdown/stats) | [92](https://packagist.org/packages/flarum/markdown/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-markdown/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-markdown/tr/) |
-| [flarum/emoji](https://github.com/flarum/emoji) | [44806](https://packagist.org/packages/flarum/emoji/stats) | [2984](https://packagist.org/packages/flarum/emoji/stats) | [92](https://packagist.org/packages/flarum/emoji/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-emoji/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-emoji/tr/) |
-| [flarum/lock](https://github.com/flarum/lock) | [44905](https://packagist.org/packages/flarum/lock/stats) | [2974](https://packagist.org/packages/flarum/lock/stats) | [92](https://packagist.org/packages/flarum/lock/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-lock/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-lock/tr/) |
-| [flarum/approval](https://github.com/flarum/approval) | [46083](https://packagist.org/packages/flarum/approval/stats) | [2971](https://packagist.org/packages/flarum/approval/stats) | [94](https://packagist.org/packages/flarum/approval/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-approval/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-approval/tr/) |
-| [flarum/sticky](https://github.com/flarum/sticky) | [44889](https://packagist.org/packages/flarum/sticky/stats) | [2971](https://packagist.org/packages/flarum/sticky/stats) | [92](https://packagist.org/packages/flarum/sticky/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-sticky/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-sticky/tr/) |
-| [flarum/mentions](https://github.com/flarum/mentions) | [45347](https://packagist.org/packages/flarum/mentions/stats) | [2967](https://packagist.org/packages/flarum/mentions/stats) | [97](https://packagist.org/packages/flarum/mentions/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-mentions/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-mentions/tr/) |
-| [flarum/tags](https://github.com/flarum/tags) | [45309](https://packagist.org/packages/flarum/tags/stats) | [2966](https://packagist.org/packages/flarum/tags/stats) | [91](https://packagist.org/packages/flarum/tags/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-tags/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-tags/tr/) |
-| [flarum/subscriptions](https://github.com/flarum/subscriptions) | [44883](https://packagist.org/packages/flarum/subscriptions/stats) | [2934](https://packagist.org/packages/flarum/subscriptions/stats) | [96](https://packagist.org/packages/flarum/subscriptions/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-subscriptions/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-subscriptions/tr/) |
-| [flarum/suspend](https://github.com/flarum/suspend) | [43670](https://packagist.org/packages/flarum/suspend/stats) | [2862](https://packagist.org/packages/flarum/suspend/stats) | [100](https://packagist.org/packages/flarum/suspend/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-suspend/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-suspend/tr/) |
-| [flarum/likes](https://github.com/flarum/likes) | [41883](https://packagist.org/packages/flarum/likes/stats) | [2779](https://packagist.org/packages/flarum/likes/stats) | [92](https://packagist.org/packages/flarum/likes/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-likes/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-likes/tr/) |
-| [flarum/pusher](https://github.com/flarum/pusher) | [41267](https://packagist.org/packages/flarum/pusher/stats) | [2750](https://packagist.org/packages/flarum/pusher/stats) | [80](https://packagist.org/packages/flarum/pusher/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-pusher/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-pusher/tr/) |
-| [flarum/auth-github](https://github.com/flarum/auth-github) | [41157](https://packagist.org/packages/flarum/auth-github/stats) | [2747](https://packagist.org/packages/flarum/auth-github/stats) | [91](https://packagist.org/packages/flarum/auth-github/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-auth-github/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-auth-github/tr/) |
-| [flarum/auth-facebook](https://github.com/flarum/auth-facebook) | [41167](https://packagist.org/packages/flarum/auth-facebook/stats) | [2736](https://packagist.org/packages/flarum/auth-facebook/stats) | [91](https://packagist.org/packages/flarum/auth-facebook/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-auth-facebook/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-auth-facebook/tr/) |
-| [flarum/statistics](https://github.com/flarum/statistics) | [38960](https://packagist.org/packages/flarum/statistics/stats) | [2735](https://packagist.org/packages/flarum/statistics/stats) | [81](https://packagist.org/packages/flarum/statistics/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-statistics/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-statistics/tr/) |
-| [flarum/auth-twitter](https://github.com/flarum/auth-twitter) | [40985](https://packagist.org/packages/flarum/auth-twitter/stats) | [2726](https://packagist.org/packages/flarum/auth-twitter/stats) | [92](https://packagist.org/packages/flarum/auth-twitter/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-auth-twitter/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-auth-twitter/tr/) |
-| [flagrow/upload](https://github.com/flagrow/upload) | [24587](https://packagist.org/packages/flagrow/upload/stats) | [1089](https://packagist.org/packages/flagrow/upload/stats) | [24](https://packagist.org/packages/flagrow/upload/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/flagrow-upload/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/flagrow-upload/tr/) |
-| [fof/formatting](https://github.com/FriendsOfFlarum/formatting) | [8541](https://packagist.org/packages/fof/formatting/stats) | [823](https://packagist.org/packages/fof/formatting/stats) | [35](https://packagist.org/packages/fof/formatting/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-formatting/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-formatting/tr/) |
-| [extiverse/bazaar](https://github.com/extiverse/bazaar) | [4660](https://packagist.org/packages/extiverse/bazaar/stats) | [697](https://packagist.org/packages/extiverse/bazaar/stats) | [45](https://packagist.org/packages/extiverse/bazaar/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/extiverse-bazaar/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/extiverse-bazaar/tr/) |
-| [fof/links](https://github.com/FriendsOfFlarum/links) | [7659](https://packagist.org/packages/fof/links/stats) | [684](https://packagist.org/packages/fof/links/stats) | [25](https://packagist.org/packages/fof/links/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-links/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-links/tr/) |
-| [fof/user-bio](https://github.com/FriendsOfFlarum/user-bio) | [8572](https://packagist.org/packages/fof/user-bio/stats) | [664](https://packagist.org/packages/fof/user-bio/stats) | [19](https://packagist.org/packages/fof/user-bio/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-user-bio/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-user-bio/tr/) |
-| [fof/polls](https://github.com/FriendsOfFlarum/polls) | [4765](https://packagist.org/packages/fof/polls/stats) | [651](https://packagist.org/packages/fof/polls/stats) | [24](https://packagist.org/packages/fof/polls/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-polls/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-polls/tr/) |
-| [v17development/flarum-seo](https://github.com/v17development/flarum-seo) | [5726](https://packagist.org/packages/v17development/flarum-seo/stats) | [627](https://packagist.org/packages/v17development/flarum-seo/stats) | [35](https://packagist.org/packages/v17development/flarum-seo/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/v17development-seo/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/v17development-seo/tr/) |
-| [michaelbelgium/flarum-discussion-views](https://github.com/MichaelBelgium/flarum-discussion-views) | [10026](https://packagist.org/packages/michaelbelgium/flarum-discussion-views/stats) | [575](https://packagist.org/packages/michaelbelgium/flarum-discussion-views/stats) | [20](https://packagist.org/packages/michaelbelgium/flarum-discussion-views/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/michaelbelgium-discussion-views/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/michaelbelgium-discussion-views/tr/) |
-| [fof/pages](https://github.com/FriendsOfFlarum/pages) | [8609](https://packagist.org/packages/fof/pages/stats) | [444](https://packagist.org/packages/fof/pages/stats) | [15](https://packagist.org/packages/fof/pages/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-pages/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-pages/tr/) |
-| [fof/follow-tags](https://github.com/FriendsOfFlarum/follow-tags) | [3809](https://packagist.org/packages/fof/follow-tags/stats) | [434](https://packagist.org/packages/fof/follow-tags/stats) | [13](https://packagist.org/packages/fof/follow-tags/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-follow-tags/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-follow-tags/tr/) |
-| [fof/reactions](https://github.com/FriendsOfFlarum/reactions) | [3589](https://packagist.org/packages/fof/reactions/stats) | [401](https://packagist.org/packages/fof/reactions/stats) | [24](https://packagist.org/packages/fof/reactions/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-reactions/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-reactions/tr/) |
-| [fof/user-directory](https://github.com/FriendsOfFlarum/user-directory) | [3178](https://packagist.org/packages/fof/user-directory/stats) | [388](https://packagist.org/packages/fof/user-directory/stats) | [28](https://packagist.org/packages/fof/user-directory/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-user-directory/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-user-directory/tr/) |
-| [fof/spamblock](https://github.com/FriendsOfFlarum/spamblock) | [4822](https://packagist.org/packages/fof/spamblock/stats) | [383](https://packagist.org/packages/fof/spamblock/stats) | [9](https://packagist.org/packages/fof/spamblock/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-spamblock/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-spamblock/tr/) |
-| [fof/merge-discussions](https://github.com/FriendsOfFlarum/merge-discussions) | [5416](https://packagist.org/packages/fof/merge-discussions/stats) | [382](https://packagist.org/packages/fof/merge-discussions/stats) | [16](https://packagist.org/packages/fof/merge-discussions/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-merge-discussions/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-merge-discussions/tr/) |
-| [wiwatsrt/flarum-ext-best-answer](https://github.com/wiwatsrt/flarum-ext-best-answer) | [12293](https://packagist.org/packages/wiwatsrt/flarum-ext-best-answer/stats) | [381](https://packagist.org/packages/wiwatsrt/flarum-ext-best-answer/stats) | [13](https://packagist.org/packages/wiwatsrt/flarum-ext-best-answer/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/wiwatsrt-best-answer/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/wiwatsrt-best-answer/tr/) |
-| [fof/split](https://github.com/FriendsOfFlarum/split) | [3615](https://packagist.org/packages/fof/split/stats) | [368](https://packagist.org/packages/fof/split/stats) | [18](https://packagist.org/packages/fof/split/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-split/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-split/tr/) |
-| [flagrow/impersonate](https://github.com/flagrow/impersonate) | [4984](https://packagist.org/packages/flagrow/impersonate/stats) | [356](https://packagist.org/packages/flagrow/impersonate/stats) | [0](https://packagist.org/packages/flagrow/impersonate/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/flagrow-impersonate/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/flagrow-impersonate/tr/) |
-| [clarkwinkelmann/flarum-ext-emojionearea](https://github.com/clarkwinkelmann/flarum-ext-emojionearea) | [7683](https://packagist.org/packages/clarkwinkelmann/flarum-ext-emojionearea/stats) | [334](https://packagist.org/packages/clarkwinkelmann/flarum-ext-emojionearea/stats) | [14](https://packagist.org/packages/clarkwinkelmann/flarum-ext-emojionearea/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/clarkwinkelmann-emojionearea/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/clarkwinkelmann-emojionearea/tr/) |
-| [fof/byobu](https://github.com/FriendsOfFlarum/byobu) | [4073](https://packagist.org/packages/fof/byobu/stats) | [325](https://packagist.org/packages/fof/byobu/stats) | [14](https://packagist.org/packages/fof/byobu/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-byobu/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-byobu/tr/) |
-| [antoinefr/flarum-ext-online](https://github.com/AntoineFr/flarum-ext-online) | [3548](https://packagist.org/packages/antoinefr/flarum-ext-online/stats) | [318](https://packagist.org/packages/antoinefr/flarum-ext-online/stats) | [14](https://packagist.org/packages/antoinefr/flarum-ext-online/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/antoinefr-online/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/antoinefr-online/tr/) |
-| [reflar/level-ranks](https://github.com/ReFlar/level-ranks) | [3784](https://packagist.org/packages/reflar/level-ranks/stats) | [316](https://packagist.org/packages/reflar/level-ranks/stats) | [21](https://packagist.org/packages/reflar/level-ranks/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/reflar-level-ranks/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/reflar-level-ranks/tr/) |
-| [datitisev/flarum-ext-dashboard](https://github.com/datitisev/flarum-ext-dashboard) | [7020](https://packagist.org/packages/datitisev/flarum-ext-dashboard/stats) | [310](https://packagist.org/packages/datitisev/flarum-ext-dashboard/stats) | [2](https://packagist.org/packages/datitisev/flarum-ext-dashboard/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/datitisev-dashboard/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/datitisev-dashboard/tr/) |
-| [fof/ignore-users](https://github.com/FriendsOfFlarum/ignore-users) | [2762](https://packagist.org/packages/fof/ignore-users/stats) | [291](https://packagist.org/packages/fof/ignore-users/stats) | [6](https://packagist.org/packages/fof/ignore-users/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-ignore-users/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-ignore-users/tr/) |
-| [fof/prevent-necrobumping](https://github.com/FriendsOfFlarum/prevent-necrobumping) | [2566](https://packagist.org/packages/fof/prevent-necrobumping/stats) | [284](https://packagist.org/packages/fof/prevent-necrobumping/stats) | [2](https://packagist.org/packages/fof/prevent-necrobumping/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-prevent-necrobumping/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-prevent-necrobumping/tr/) |
-| [fof/recaptcha](https://github.com/FriendsOfFlarum/recaptcha) | [2318](https://packagist.org/packages/fof/recaptcha/stats) | [276](https://packagist.org/packages/fof/recaptcha/stats) | [24](https://packagist.org/packages/fof/recaptcha/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-recaptcha/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-recaptcha/tr/) |
-| [flagrow/flarum-ext-analytics](https://github.com/flagrow/analytics) | [10745](https://packagist.org/packages/flagrow/flarum-ext-analytics/stats) | [268](https://packagist.org/packages/flagrow/flarum-ext-analytics/stats) | [13](https://packagist.org/packages/flagrow/flarum-ext-analytics/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/flagrow-analytics/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/flagrow-analytics/tr/) |
-| [fof/socialprofile](https://github.com/FriendsOfFlarum/socialprofile) | [2373](https://packagist.org/packages/fof/socialprofile/stats) | [267](https://packagist.org/packages/fof/socialprofile/stats) | [18](https://packagist.org/packages/fof/socialprofile/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-socialprofile/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-socialprofile/tr/) |
-| [matteocontrini/flarum-imgur-upload](https://github.com/matteocontrini/flarum-imgur-upload) | [1710](https://packagist.org/packages/matteocontrini/flarum-imgur-upload/stats) | [240](https://packagist.org/packages/matteocontrini/flarum-imgur-upload/stats) | [4](https://packagist.org/packages/matteocontrini/flarum-imgur-upload/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/matteocontrini-imgur-upload/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/matteocontrini-imgur-upload/tr/) |
-| [fof/share-social](https://github.com/FriendsOfFlarum/share-social) | [1257](https://packagist.org/packages/fof/share-social/stats) | [240](https://packagist.org/packages/fof/share-social/stats) | [17](https://packagist.org/packages/fof/share-social/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-share-social/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-share-social/tr/) |
-| [flagrow/ads](https://github.com/FriendsOfFlarum/ads) | [5074](https://packagist.org/packages/flagrow/ads/stats) | [232](https://packagist.org/packages/flagrow/ads/stats) | [11](https://packagist.org/packages/flagrow/ads/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/flagrow-ads/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/flagrow-ads/tr/) |
-| [fof/nightmode](https://github.com/FriendsOfFlarum/nightmode) | [929](https://packagist.org/packages/fof/nightmode/stats) | [216](https://packagist.org/packages/fof/nightmode/stats) | [24](https://packagist.org/packages/fof/nightmode/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-nightmode/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-nightmode/tr/) |
-| [fof/gamification](https://github.com/FriendsOfFlarum/gamification) | [1260](https://packagist.org/packages/fof/gamification/stats) | [206](https://packagist.org/packages/fof/gamification/stats) | [5](https://packagist.org/packages/fof/gamification/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-gamification/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-gamification/tr/) |
-| [michaelbelgium/flarum-profile-views](https://github.com/MichaelBelgium/flarum-profile-views) | [3079](https://packagist.org/packages/michaelbelgium/flarum-profile-views/stats) | [205](https://packagist.org/packages/michaelbelgium/flarum-profile-views/stats) | [5](https://packagist.org/packages/michaelbelgium/flarum-profile-views/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/michaelbelgium-profile-views/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/michaelbelgium-profile-views/tr/) |
-| [fof/linguist](https://github.com/FriendsOfFlarum/linguist) | [1033](https://packagist.org/packages/fof/linguist/stats) | [197](https://packagist.org/packages/fof/linguist/stats) | [7](https://packagist.org/packages/fof/linguist/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-linguist/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-linguist/tr/) |
-| [fof/drafts](https://github.com/FriendsOfFlarum/drafts) | [1421](https://packagist.org/packages/fof/drafts/stats) | [168](https://packagist.org/packages/fof/drafts/stats) | [10](https://packagist.org/packages/fof/drafts/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-drafts/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-drafts/tr/) |
-| [fof/pretty-mail](https://github.com/FriendsOfFlarum/pretty-mail) | [837](https://packagist.org/packages/fof/pretty-mail/stats) | [161](https://packagist.org/packages/fof/pretty-mail/stats) | [15](https://packagist.org/packages/fof/pretty-mail/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-pretty-mail/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-pretty-mail/tr/) |
-| [kilowhat/flarum-ext-mailing](https://github.com/kilowhat/flarum-ext-mailing) | [976](https://packagist.org/packages/kilowhat/flarum-ext-mailing/stats) | [157](https://packagist.org/packages/kilowhat/flarum-ext-mailing/stats) | [10](https://packagist.org/packages/kilowhat/flarum-ext-mailing/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/kilowhat-mailing/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/kilowhat-mailing/tr/) |
-| [saleksin/flarum-auth-google](https://github.com/saleksin/flarum-auth-google) | [1387](https://packagist.org/packages/saleksin/flarum-auth-google/stats) | [147](https://packagist.org/packages/saleksin/flarum-auth-google/stats) | [12](https://packagist.org/packages/saleksin/flarum-auth-google/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/saleksin-auth-google/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/saleksin-auth-google/tr/) |
-| [fof/default-group](https://github.com/FriendsOfFlarum/default-group) | [2555](https://packagist.org/packages/fof/default-group/stats) | [145](https://packagist.org/packages/fof/default-group/stats) | [10](https://packagist.org/packages/fof/default-group/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-default-group/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-default-group/tr/) |
-| [zerosonesfun/announce](https://github.com/zerosonesfun/announce) | [928](https://packagist.org/packages/zerosonesfun/announce/stats) | [141](https://packagist.org/packages/zerosonesfun/announce/stats) | [0](https://packagist.org/packages/zerosonesfun/announce/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/zerosonesfun-announce/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/zerosonesfun-announce/tr/) |
-| [fof/terms](https://github.com/FriendsOfFlarum/terms) | [536](https://packagist.org/packages/fof/terms/stats) | [132](https://packagist.org/packages/fof/terms/stats) | [3](https://packagist.org/packages/fof/terms/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-terms/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-terms/tr/) |
-| [fof/masquerade](https://github.com/FriendsOfFlarum/masquerade) | [1076](https://packagist.org/packages/fof/masquerade/stats) | [130](https://packagist.org/packages/fof/masquerade/stats) | [1](https://packagist.org/packages/fof/masquerade/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-masquerade/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-masquerade/tr/) |
-| [fof/best-answer](https://github.com/FriendsOfFlarum/best-answer) | [452](https://packagist.org/packages/fof/best-answer/stats) | [125](https://packagist.org/packages/fof/best-answer/stats) | [12](https://packagist.org/packages/fof/best-answer/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-best-answer/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-best-answer/tr/) |
-| [antoinefr/flarum-ext-money](https://github.com/AntoineFr/flarum-ext-money) | [2994](https://packagist.org/packages/antoinefr/flarum-ext-money/stats) | [123](https://packagist.org/packages/antoinefr/flarum-ext-money/stats) | [1](https://packagist.org/packages/antoinefr/flarum-ext-money/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/antoinefr-money/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/antoinefr-money/tr/) |
-| [fof/transliterator](https://github.com/FriendsOfFlarum/transliterator) | [1387](https://packagist.org/packages/fof/transliterator/stats) | [120](https://packagist.org/packages/fof/transliterator/stats) | [13](https://packagist.org/packages/fof/transliterator/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-transliterator/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-transliterator/tr/) |
-| [fof/auth-discord](https://github.com/FriendsOfFlarum/auth-discord) | [786](https://packagist.org/packages/fof/auth-discord/stats) | [118](https://packagist.org/packages/fof/auth-discord/stats) | [15](https://packagist.org/packages/fof/auth-discord/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-auth-discord/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-auth-discord/tr/) |
-| [fof/disposable-emails](https://github.com/FriendsOfFlarum/disposable-emails) | [751](https://packagist.org/packages/fof/disposable-emails/stats) | [118](https://packagist.org/packages/fof/disposable-emails/stats) | [2](https://packagist.org/packages/fof/disposable-emails/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-disposable-emails/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-disposable-emails/tr/) |
-| [fof/forum-statistics-widget](https://github.com/FriendsOfFlarum/forum-statistics-widget) | [172](https://packagist.org/packages/fof/forum-statistics-widget/stats) | [116](https://packagist.org/packages/fof/forum-statistics-widget/stats) | [23](https://packagist.org/packages/fof/forum-statistics-widget/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-forum-statistics-widget/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-forum-statistics-widget/tr/) |
-| [fof/ban-ips](https://github.com/FriendsOfFlarum/ban-ips) | [895](https://packagist.org/packages/fof/ban-ips/stats) | [114](https://packagist.org/packages/fof/ban-ips/stats) | [5](https://packagist.org/packages/fof/ban-ips/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-ban-ips/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-ban-ips/tr/) |
-| [sycho/flarum-profile-cover](https://github.com/SychO9/flarum-profile-cover) | [483](https://packagist.org/packages/sycho/flarum-profile-cover/stats) | [100](https://packagist.org/packages/sycho/flarum-profile-cover/stats) | [2](https://packagist.org/packages/sycho/flarum-profile-cover/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/sycho-profile-cover/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/sycho-profile-cover/tr/) |
-| [fof/secure-https](https://github.com/FriendsOfFlarum/secure-https) | [1498](https://packagist.org/packages/fof/secure-https/stats) | [96](https://packagist.org/packages/fof/secure-https/stats) | [4](https://packagist.org/packages/fof/secure-https/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-secure-https/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-secure-https/tr/) |
-| [fof/sentry](https://github.com/FriendsOfFlarum/sentry) | [848](https://packagist.org/packages/fof/sentry/stats) | [95](https://packagist.org/packages/fof/sentry/stats) | [1](https://packagist.org/packages/fof/sentry/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-sentry/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-sentry/tr/) |
-| [fof/username-request](https://github.com/FriendsOfFlarum/username-request) | [744](https://packagist.org/packages/fof/username-request/stats) | [89](https://packagist.org/packages/fof/username-request/stats) | [1](https://packagist.org/packages/fof/username-request/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-username-request/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-username-request/tr/) |
-| [fof/subscribed](https://github.com/FriendsOfFlarum/subscribed) | [734](https://packagist.org/packages/fof/subscribed/stats) | [83](https://packagist.org/packages/fof/subscribed/stats) | [11](https://packagist.org/packages/fof/subscribed/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-subscribed/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-subscribed/tr/) |
-| [nikovonlas/flarum-ext-web-push](https://github.com/NikoVonLas/flarum-ext-web-push) | [293](https://packagist.org/packages/nikovonlas/flarum-ext-web-push/stats) | [82](https://packagist.org/packages/nikovonlas/flarum-ext-web-push/stats) | [1](https://packagist.org/packages/nikovonlas/flarum-ext-web-push/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/nikovonlas-web-push/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/nikovonlas-web-push/tr/) |
-| [reflar/doorman](https://github.com/FriendsOfFlarum/doorman) | [1494](https://packagist.org/packages/reflar/doorman/stats) | [81](https://packagist.org/packages/reflar/doorman/stats) | [2](https://packagist.org/packages/reflar/doorman/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/reflar-doorman/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/reflar-doorman/tr/) |
-| [reflar/cookie-consent](https://github.com/ReFlar/cookie-consent) | [948](https://packagist.org/packages/reflar/cookie-consent/stats) | [81](https://packagist.org/packages/reflar/cookie-consent/stats) | [9](https://packagist.org/packages/reflar/cookie-consent/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/reflar-cookie-consent/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/reflar-cookie-consent/tr/) |
-| [amaurycarrade/flarum-ext-syndication](https://github.com/AmauryCarrade/flarum-ext-syndication) | [2420](https://packagist.org/packages/amaurycarrade/flarum-ext-syndication/stats) | [79](https://packagist.org/packages/amaurycarrade/flarum-ext-syndication/stats) | [4](https://packagist.org/packages/amaurycarrade/flarum-ext-syndication/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/amaurycarrade-syndication/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/amaurycarrade-syndication/tr/) |
-| [fof/stopforumspam](https://github.com/FriendsOfFlarum/stopforumspam) | [741](https://packagist.org/packages/fof/stopforumspam/stats) | [76](https://packagist.org/packages/fof/stopforumspam/stats) | [1](https://packagist.org/packages/fof/stopforumspam/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-stopforumspam/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-stopforumspam/tr/) |
-| [clarkwinkelmann/flarum-ext-status](https://github.com/clarkwinkelmann/flarum-ext-status) | [196](https://packagist.org/packages/clarkwinkelmann/flarum-ext-status/stats) | [76](https://packagist.org/packages/clarkwinkelmann/flarum-ext-status/stats) | [13](https://packagist.org/packages/clarkwinkelmann/flarum-ext-status/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/clarkwinkelmann-status/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/clarkwinkelmann-status/tr/) |
-| [fof/custom-footer](https://github.com/FriendsOfFlarum/custom-footer) | [974](https://packagist.org/packages/fof/custom-footer/stats) | [75](https://packagist.org/packages/fof/custom-footer/stats) | [2](https://packagist.org/packages/fof/custom-footer/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-custom-footer/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-custom-footer/tr/) |
-| [tituspijean/flarum-ext-auth-ssowat](https://github.com/tituspijean/flarum-ext-auth-ssowat) | [2366](https://packagist.org/packages/tituspijean/flarum-ext-auth-ssowat/stats) | [74](https://packagist.org/packages/tituspijean/flarum-ext-auth-ssowat/stats) | [2](https://packagist.org/packages/tituspijean/flarum-ext-auth-ssowat/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/tituspijean-auth-ssowat/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/tituspijean-auth-ssowat/tr/) |
-| [reflar/twofactor](https://github.com/ReFlar/twofactor) | [859](https://packagist.org/packages/reflar/twofactor/stats) | [73](https://packagist.org/packages/reflar/twofactor/stats) | [3](https://packagist.org/packages/reflar/twofactor/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/reflar-twofactor/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/reflar-twofactor/tr/) |
-| [xelson/flarum-ext-chat](https://github.com/Xelson/flarum-ext-chat) | [70](https://packagist.org/packages/xelson/flarum-ext-chat/stats) | [70](https://packagist.org/packages/xelson/flarum-ext-chat/stats) | [6](https://packagist.org/packages/xelson/flarum-ext-chat/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/xelson-chat/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/xelson-chat/tr/) |
-| [squeevee/flarum-ext-fancybox](https://github.com/squeevee/flarum-ext-fancybox) | [681](https://packagist.org/packages/squeevee/flarum-ext-fancybox/stats) | [67](https://packagist.org/packages/squeevee/flarum-ext-fancybox/stats) | [2](https://packagist.org/packages/squeevee/flarum-ext-fancybox/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/squeevee-fancybox/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/squeevee-fancybox/tr/) |
-| [clarkwinkelmann/flarum-ext-author-change](https://github.com/clarkwinkelmann/flarum-ext-author-change) | [297](https://packagist.org/packages/clarkwinkelmann/flarum-ext-author-change/stats) | [61](https://packagist.org/packages/clarkwinkelmann/flarum-ext-author-change/stats) | [0](https://packagist.org/packages/clarkwinkelmann/flarum-ext-author-change/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/clarkwinkelmann-author-change/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/clarkwinkelmann-author-change/tr/) |
-| [reflar/webhooks](https://github.com/ReFlar/webhooks) | [857](https://packagist.org/packages/reflar/webhooks/stats) | [58](https://packagist.org/packages/reflar/webhooks/stats) | [1](https://packagist.org/packages/reflar/webhooks/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/reflar-webhooks/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/reflar-webhooks/tr/) |
-| [the-turk/flarum-mathren](https://github.com/the-turk/flarum-mathren) | [58](https://packagist.org/packages/the-turk/flarum-mathren/stats) | [58](https://packagist.org/packages/the-turk/flarum-mathren/stats) | [0](https://packagist.org/packages/the-turk/flarum-mathren/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/the-turk-mathren/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/the-turk-mathren/tr/) |
-| [fof/frontpage](https://github.com/FriendsOfFlarum/frontpage) | [671](https://packagist.org/packages/fof/frontpage/stats) | [56](https://packagist.org/packages/fof/frontpage/stats) | [3](https://packagist.org/packages/fof/frontpage/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-frontpage/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-frontpage/tr/) |
-| [kvothe/reply-to-see](https://github.com/oaklinq/flarum-ext-reply2see) | [559](https://packagist.org/packages/kvothe/reply-to-see/stats) | [56](https://packagist.org/packages/kvothe/reply-to-see/stats) | [12](https://packagist.org/packages/kvothe/reply-to-see/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/kvothe-reply-to-see/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/kvothe-reply-to-see/tr/) |
-| [kvothe/keyboard-shortcuts](https://github.com/oaklinq/flarum-ext-keyboard-shortcuts) | [273](https://packagist.org/packages/kvothe/keyboard-shortcuts/stats) | [54](https://packagist.org/packages/kvothe/keyboard-shortcuts/stats) | [0](https://packagist.org/packages/kvothe/keyboard-shortcuts/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/kvothe-keyboard-shortcuts/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/kvothe-keyboard-shortcuts/tr/) |
-| [ziymed/backtowebsite](https://github.com/ziymed/BackToWebsite) | [474](https://packagist.org/packages/ziymed/backtowebsite/stats) | [50](https://packagist.org/packages/ziymed/backtowebsite/stats) | [1](https://packagist.org/packages/ziymed/backtowebsite/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/ziymed-backtowebsite/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/ziymed-backtowebsite/tr/) |
-| [maicol07/flarum-ext-sso](https://github.com/maicol07/flarum-ext-sso) | [158](https://packagist.org/packages/maicol07/flarum-ext-sso/stats) | [48](https://packagist.org/packages/maicol07/flarum-ext-sso/stats) | [4](https://packagist.org/packages/maicol07/flarum-ext-sso/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/maicol07-sso/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/maicol07-sso/tr/) |
-| [nomiscz/flarum-ext-auth-linkedin](https://github.com/NomisCZ/flarum-ext-auth-linkedin) | [112](https://packagist.org/packages/nomiscz/flarum-ext-auth-linkedin/stats) | [48](https://packagist.org/packages/nomiscz/flarum-ext-auth-linkedin/stats) | [1](https://packagist.org/packages/nomiscz/flarum-ext-auth-linkedin/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/nomiscz-auth-linkedin/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/nomiscz-auth-linkedin/tr/) |
-| [flagrow/mason](https://github.com/flagrow/mason) | [1617](https://packagist.org/packages/flagrow/mason/stats) | [47](https://packagist.org/packages/flagrow/mason/stats) | [0](https://packagist.org/packages/flagrow/mason/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/flagrow-mason/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/flagrow-mason/tr/) |
-| [dem13n/nickname-changer](https://github.com/Dem13n/nickname-changer) | [333](https://packagist.org/packages/dem13n/nickname-changer/stats) | [45](https://packagist.org/packages/dem13n/nickname-changer/stats) | [0](https://packagist.org/packages/dem13n/nickname-changer/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/dem13n-nickname-changer/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/dem13n-nickname-changer/tr/) |
-| [dem13n/auth-yandex](https://github.com/Dem13n/auth-yandex) | [107](https://packagist.org/packages/dem13n/auth-yandex/stats) | [45](https://packagist.org/packages/dem13n/auth-yandex/stats) | [1](https://packagist.org/packages/dem13n/auth-yandex/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/dem13n-auth-yandex/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/dem13n-auth-yandex/tr/) |
-| [nomiscz/flarum-ext-auth-steam](https://github.com/NomisCZ/flarum-ext-auth-steam) | [356](https://packagist.org/packages/nomiscz/flarum-ext-auth-steam/stats) | [40](https://packagist.org/packages/nomiscz/flarum-ext-auth-steam/stats) | [3](https://packagist.org/packages/nomiscz/flarum-ext-auth-steam/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/nomiscz-auth-steam/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/nomiscz-auth-steam/tr/) |
-| [fof/geoip](https://github.com/FriendsOfFlarum/geoip) | [440](https://packagist.org/packages/fof/geoip/stats) | [39](https://packagist.org/packages/fof/geoip/stats) | [1](https://packagist.org/packages/fof/geoip/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-geoip/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-geoip/tr/) |
-| [veriael/markdown](https://github.com/Veriael/markdown) | [89](https://packagist.org/packages/veriael/markdown/stats) | [38](https://packagist.org/packages/veriael/markdown/stats) | [0](https://packagist.org/packages/veriael/markdown/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/veriael-markdown/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/veriael-markdown/tr/) |
-| [kvothe/signup-button](https://github.com/oaklinq/flarum-signup-button) | [454](https://packagist.org/packages/kvothe/signup-button/stats) | [34](https://packagist.org/packages/kvothe/signup-button/stats) | [0](https://packagist.org/packages/kvothe/signup-button/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/kvothe-signup-button/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/kvothe-signup-button/tr/) |
-| [zhishiq/flarum-redis](https://github.com/ZhiShiQ/FlarumRedis) | [338](https://packagist.org/packages/zhishiq/flarum-redis/stats) | [33](https://packagist.org/packages/zhishiq/flarum-redis/stats) | [2](https://packagist.org/packages/zhishiq/flarum-redis/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/zhishiq-redis/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/zhishiq-redis/tr/) |
-| [flarum/akismet](https://github.com/flarum/akismet) | [6213](https://packagist.org/packages/flarum/akismet/stats) | [31](https://packagist.org/packages/flarum/akismet/stats) | [0](https://packagist.org/packages/flarum/akismet/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-akismet/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-akismet/tr/) |
-| [zhishiq/flarum-queue](https://github.com/ZhiShiQ/FlarumQueue) | [234](https://packagist.org/packages/zhishiq/flarum-queue/stats) | [31](https://packagist.org/packages/zhishiq/flarum-queue/stats) | [2](https://packagist.org/packages/zhishiq/flarum-queue/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/zhishiq-queue/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/zhishiq-queue/tr/) |
-| [irony/flarum-ext-login2see](https://github.com/892768447/flarum-ext-login2see) | [97](https://packagist.org/packages/irony/flarum-ext-login2see/stats) | [31](https://packagist.org/packages/irony/flarum-ext-login2see/stats) | [9](https://packagist.org/packages/irony/flarum-ext-login2see/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/irony-login2see/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/irony-login2see/tr/) |
-| [fof/pwned-passwords](https://github.com/FriendsOfFlarum/pwned-passwords) | [46](https://packagist.org/packages/fof/pwned-passwords/stats) | [31](https://packagist.org/packages/fof/pwned-passwords/stats) | [2](https://packagist.org/packages/fof/pwned-passwords/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-pwned-passwords/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-pwned-passwords/tr/) |
-| [dem13n/quad-theme](https://github.com/Dem13n/quad-theme) | [31](https://packagist.org/packages/dem13n/quad-theme/stats) | [31](https://packagist.org/packages/dem13n/quad-theme/stats) | [5](https://packagist.org/packages/dem13n/quad-theme/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/dem13n-quad-theme/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/dem13n-quad-theme/tr/) |
-| [fof/html-errors](https://github.com/FriendsOfFlarum/html-errors) | [58](https://packagist.org/packages/fof/html-errors/stats) | [30](https://packagist.org/packages/fof/html-errors/stats) | [10](https://packagist.org/packages/fof/html-errors/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-html-errors/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-html-errors/tr/) |
-| [flagrow/fonts](https://github.com/flagrow/fonts) | [1310](https://packagist.org/packages/flagrow/fonts/stats) | [26](https://packagist.org/packages/flagrow/fonts/stats) | [0](https://packagist.org/packages/flagrow/fonts/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/flagrow-fonts/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/flagrow-fonts/tr/) |
-| [zhishiq/flarum-pusher](https://github.com/ZhiShiQ/FlarumPusher) | [192](https://packagist.org/packages/zhishiq/flarum-pusher/stats) | [25](https://packagist.org/packages/zhishiq/flarum-pusher/stats) | [2](https://packagist.org/packages/zhishiq/flarum-pusher/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/zhishiq-pusher/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/zhishiq-pusher/tr/) |
-| [clarkwinkelmann/catch-the-fish](https://github.com/clarkwinkelmann/catch-the-fish) | [164](https://packagist.org/packages/clarkwinkelmann/catch-the-fish/stats) | [24](https://packagist.org/packages/clarkwinkelmann/catch-the-fish/stats) | [0](https://packagist.org/packages/clarkwinkelmann/catch-the-fish/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/clarkwinkelmann-catch-the-fish/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/clarkwinkelmann-catch-the-fish/tr/) |
-| [michaelbelgium/mybb-to-flarum](https://github.com/MichaelBelgium/mybb_to_flarum) | [146](https://packagist.org/packages/michaelbelgium/mybb-to-flarum/stats) | [24](https://packagist.org/packages/michaelbelgium/mybb-to-flarum/stats) | [0](https://packagist.org/packages/michaelbelgium/mybb-to-flarum/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/michaelbelgium-mybb-to-flarum/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/michaelbelgium-mybb-to-flarum/tr/) |
-| [migratetoflarum/fake-data](https://github.com/migratetoflarum/fake-data) | [150](https://packagist.org/packages/migratetoflarum/fake-data/stats) | [23](https://packagist.org/packages/migratetoflarum/fake-data/stats) | [1](https://packagist.org/packages/migratetoflarum/fake-data/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/migratetoflarum-fake-data/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/migratetoflarum-fake-data/tr/) |
-| [dotronglong/flarum-hide-me](https://github.com/dotronglong/flarum-hide-me) | [29](https://packagist.org/packages/dotronglong/flarum-hide-me/stats) | [23](https://packagist.org/packages/dotronglong/flarum-hide-me/stats) | [0](https://packagist.org/packages/dotronglong/flarum-hide-me/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/dotronglong-hide-me/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/dotronglong-hide-me/tr/) |
-| [tpokorra/flarum-ext-post-notification](https://github.com/tpokorra/flarum-ext-post-notification) | [177](https://packagist.org/packages/tpokorra/flarum-ext-post-notification/stats) | [22](https://packagist.org/packages/tpokorra/flarum-ext-post-notification/stats) | [1](https://packagist.org/packages/tpokorra/flarum-ext-post-notification/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/tpokorra-post-notification/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/tpokorra-post-notification/tr/) |
-| [tank/perspective](https://github.com/tankerkiller125/flarum-perspective) | [139](https://packagist.org/packages/tank/perspective/stats) | [22](https://packagist.org/packages/tank/perspective/stats) | [0](https://packagist.org/packages/tank/perspective/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/tank-perspective/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/tank-perspective/tr/) |
-| [dexif/telegram](https://github.com/dexif/telegram) | [58](https://packagist.org/packages/dexif/telegram/stats) | [21](https://packagist.org/packages/dexif/telegram/stats) | [0](https://packagist.org/packages/dexif/telegram/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/dexif-telegram/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/dexif-telegram/tr/) |
-| [kvothe/spoiler-bbcode](https://github.com/oaklinq/flarum-ext-spoiler-bbcode) | [245](https://packagist.org/packages/kvothe/spoiler-bbcode/stats) | [20](https://packagist.org/packages/kvothe/spoiler-bbcode/stats) | [0](https://packagist.org/packages/kvothe/spoiler-bbcode/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/kvothe-spoiler-bbcode/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/kvothe-spoiler-bbcode/tr/) |
-| [shriker/flarum-pronouns](https://github.com/shriker/flarum-pronouns) | [104](https://packagist.org/packages/shriker/flarum-pronouns/stats) | [19](https://packagist.org/packages/shriker/flarum-pronouns/stats) | [0](https://packagist.org/packages/shriker/flarum-pronouns/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/shriker-pronouns/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/shriker-pronouns/tr/) |
-| [minr/flarum-ext-auth-weibo](https://github.com/minr/auth-weibo) | [19](https://packagist.org/packages/minr/flarum-ext-auth-weibo/stats) | [19](https://packagist.org/packages/minr/flarum-ext-auth-weibo/stats) | [0](https://packagist.org/packages/minr/flarum-ext-auth-weibo/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/minr-auth-weibo/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/minr-auth-weibo/tr/) |
-| [fajuu/flarum-icons](https://github.com/Fajuu/flarum-icons) | [181](https://packagist.org/packages/fajuu/flarum-icons/stats) | [16](https://packagist.org/packages/fajuu/flarum-icons/stats) | [3](https://packagist.org/packages/fajuu/flarum-icons/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/fajuu-icons/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/fajuu-icons/tr/) |
-| [irony/flarum-ext-bing-wallpaper](https://github.com/892768447/flarum-ext-bing-wallpaper) | [23](https://packagist.org/packages/irony/flarum-ext-bing-wallpaper/stats) | [15](https://packagist.org/packages/irony/flarum-ext-bing-wallpaper/stats) | [7](https://packagist.org/packages/irony/flarum-ext-bing-wallpaper/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/irony-bing-wallpaper/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/irony-bing-wallpaper/tr/) |
-| [simonxeko/follow-users](https://github.com/simonxeko/follow-users) | [14](https://packagist.org/packages/simonxeko/follow-users/stats) | [14](https://packagist.org/packages/simonxeko/follow-users/stats) | [1](https://packagist.org/packages/simonxeko/follow-users/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/simonxeko-follow-users/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/simonxeko-follow-users/tr/) |
-| [fajuu/contactbutton](https://github.com/Fajuu/ContactButton) | [682](https://packagist.org/packages/fajuu/contactbutton/stats) | [13](https://packagist.org/packages/fajuu/contactbutton/stats) | [1](https://packagist.org/packages/fajuu/contactbutton/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/fajuu-contactbutton/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/fajuu-contactbutton/tr/) |
-| [clarkwinkelmann/flarum-ext-post-date](https://github.com/clarkwinkelmann/flarum-ext-post-date) | [213](https://packagist.org/packages/clarkwinkelmann/flarum-ext-post-date/stats) | [13](https://packagist.org/packages/clarkwinkelmann/flarum-ext-post-date/stats) | [2](https://packagist.org/packages/clarkwinkelmann/flarum-ext-post-date/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/clarkwinkelmann-post-date/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/clarkwinkelmann-post-date/tr/) |
-| [the-turk/flarum-password-strength](https://github.com/the-turk/flarum-password-strength) | [13](https://packagist.org/packages/the-turk/flarum-password-strength/stats) | [13](https://packagist.org/packages/the-turk/flarum-password-strength/stats) | [2](https://packagist.org/packages/the-turk/flarum-password-strength/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/the-turk-password-strength/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/the-turk-password-strength/tr/) |
-| [flagrow/passport](https://github.com/flagrow/passport) | [814](https://packagist.org/packages/flagrow/passport/stats) | [12](https://packagist.org/packages/flagrow/passport/stats) | [0](https://packagist.org/packages/flagrow/passport/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/flagrow-passport/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/flagrow-passport/tr/) |
-| [minr/flarum-ext-auth-qq](https://github.com/minr/flarum-ext-auth-qq) | [17](https://packagist.org/packages/minr/flarum-ext-auth-qq/stats) | [11](https://packagist.org/packages/minr/flarum-ext-auth-qq/stats) | [0](https://packagist.org/packages/minr/flarum-ext-auth-qq/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/minr-auth-qq/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/minr-auth-qq/tr/) |
-| [hiqstd/flarum-ext-close](https://github.com/HiQStd/flarum-ext-close) | [110](https://packagist.org/packages/hiqstd/flarum-ext-close/stats) | [9](https://packagist.org/packages/hiqstd/flarum-ext-close/stats) | [1](https://packagist.org/packages/hiqstd/flarum-ext-close/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/hiqstd-close/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/hiqstd-close/tr/) |
-| [nikovonlas/flarum-ext-auth-vk](https://github.com/NikoVonLas/flarum-ext-auth-vk) | [84](https://packagist.org/packages/nikovonlas/flarum-ext-auth-vk/stats) | [8](https://packagist.org/packages/nikovonlas/flarum-ext-auth-vk/stats) | [0](https://packagist.org/packages/nikovonlas/flarum-ext-auth-vk/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/nikovonlas-auth-vk/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/nikovonlas-auth-vk/tr/) |
-| [clarkwinkelmann/flarum-ext-create-user-modal](https://github.com/clarkwinkelmann/flarum-ext-create-user-modal) | [8](https://packagist.org/packages/clarkwinkelmann/flarum-ext-create-user-modal/stats) | [8](https://packagist.org/packages/clarkwinkelmann/flarum-ext-create-user-modal/stats) | [0](https://packagist.org/packages/clarkwinkelmann/flarum-ext-create-user-modal/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/clarkwinkelmann-create-user-modal/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/clarkwinkelmann-create-user-modal/tr/) |
-| [dem13n/auth-vkontakte](https://github.com/Dem13n/auth-vkontakte) | [61](https://packagist.org/packages/dem13n/auth-vkontakte/stats) | [7](https://packagist.org/packages/dem13n/auth-vkontakte/stats) | [2](https://packagist.org/packages/dem13n/auth-vkontakte/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/dem13n-auth-vkontakte/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/dem13n-auth-vkontakte/tr/) |
-| [xmugenx/flarum-ext-post-blacklist](https://github.com/xmugenx/flarum-ext-post-blacklist) | [58](https://packagist.org/packages/xmugenx/flarum-ext-post-blacklist/stats) | [7](https://packagist.org/packages/xmugenx/flarum-ext-post-blacklist/stats) | [0](https://packagist.org/packages/xmugenx/flarum-ext-post-blacklist/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/xmugenx-post-blacklist/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/xmugenx-post-blacklist/tr/) |
-| [migratetoflarum/canonical](https://github.com/migratetoflarum/canonical) | [158](https://packagist.org/packages/migratetoflarum/canonical/stats) | [6](https://packagist.org/packages/migratetoflarum/canonical/stats) | [0](https://packagist.org/packages/migratetoflarum/canonical/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/migratetoflarum-canonical/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/migratetoflarum-canonical/tr/) |
-| [fof/open-collective](https://github.com/FriendsOfFlarum/open-collective) | [33](https://packagist.org/packages/fof/open-collective/stats) | [6](https://packagist.org/packages/fof/open-collective/stats) | [0](https://packagist.org/packages/fof/open-collective/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-open-collective/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-open-collective/tr/) |
-| [simonxeko/preview-discussion](https://github.com/simonxeko/flarum-ext-preview-discussion) | [6](https://packagist.org/packages/simonxeko/preview-discussion/stats) | [6](https://packagist.org/packages/simonxeko/preview-discussion/stats) | [0](https://packagist.org/packages/simonxeko/preview-discussion/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/simonxeko-preview-discussion/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/simonxeko-preview-discussion/tr/) |
-| [clarkwinkelmann/flarum-ext-passwordless](https://github.com/clarkwinkelmann/flarum-ext-passwordless) | [6](https://packagist.org/packages/clarkwinkelmann/flarum-ext-passwordless/stats) | [6](https://packagist.org/packages/clarkwinkelmann/flarum-ext-passwordless/stats) | [0](https://packagist.org/packages/clarkwinkelmann/flarum-ext-passwordless/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/clarkwinkelmann-passwordless/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/clarkwinkelmann-passwordless/tr/) |
-| [tituspijean/flarum-ext-auth-ldap](https://github.com/tituspijean/flarum-ext-auth-ldap) | [112](https://packagist.org/packages/tituspijean/flarum-ext-auth-ldap/stats) | [5](https://packagist.org/packages/tituspijean/flarum-ext-auth-ldap/stats) | [0](https://packagist.org/packages/tituspijean/flarum-ext-auth-ldap/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/tituspijean-auth-ldap/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/tituspijean-auth-ldap/tr/) |
-| [migratetoflarum/vbulletin-redirects](https://github.com/migratetoflarum/vbulletin-redirects) | [80](https://packagist.org/packages/migratetoflarum/vbulletin-redirects/stats) | [4](https://packagist.org/packages/migratetoflarum/vbulletin-redirects/stats) | [4](https://packagist.org/packages/migratetoflarum/vbulletin-redirects/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/migratetoflarum-vbulletin-redirects/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/migratetoflarum-vbulletin-redirects/tr/) |
-| [irony/flarum-ext-code-insert](https://github.com/892768447/flarum-ext-code-insert) | [40](https://packagist.org/packages/irony/flarum-ext-code-insert/stats) | [4](https://packagist.org/packages/irony/flarum-ext-code-insert/stats) | [0](https://packagist.org/packages/irony/flarum-ext-code-insert/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/irony-code-insert/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/irony-code-insert/tr/) |
-| [dem13n/auth-mailru](https://github.com/Dem13n/auth-mailru) | [22](https://packagist.org/packages/dem13n/auth-mailru/stats) | [4](https://packagist.org/packages/dem13n/auth-mailru/stats) | [0](https://packagist.org/packages/dem13n/auth-mailru/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/dem13n-auth-mailru/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/dem13n-auth-mailru/tr/) |
-| [kilowhat/flarum-ext-affiliation-links](https://github.com/kilowhat/flarum-ext-affiliation-links) | [15](https://packagist.org/packages/kilowhat/flarum-ext-affiliation-links/stats) | [4](https://packagist.org/packages/kilowhat/flarum-ext-affiliation-links/stats) | [1](https://packagist.org/packages/kilowhat/flarum-ext-affiliation-links/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/kilowhat-affiliation-links/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/kilowhat-affiliation-links/tr/) |
-| [giga300/flarum-auth-discord](https://github.com/giga300/flarum-auth-discord) | [31](https://packagist.org/packages/giga300/flarum-auth-discord/stats) | [3](https://packagist.org/packages/giga300/flarum-auth-discord/stats) | [0](https://packagist.org/packages/giga300/flarum-auth-discord/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/giga300-auth-discord/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/giga300-auth-discord/tr/) |
-| [irony/flarum-ext-google-search](https://github.com/892768447/flarum-ext-google-search) | [18](https://packagist.org/packages/irony/flarum-ext-google-search/stats) | [3](https://packagist.org/packages/irony/flarum-ext-google-search/stats) | [0](https://packagist.org/packages/irony/flarum-ext-google-search/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/irony-google-search/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/irony-google-search/tr/) |
-| [irony/flarum-ext-webhook](https://github.com/892768447/flarum-ext-webhook) | [11](https://packagist.org/packages/irony/flarum-ext-webhook/stats) | [3](https://packagist.org/packages/irony/flarum-ext-webhook/stats) | [0](https://packagist.org/packages/irony/flarum-ext-webhook/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/irony-webhook/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/irony-webhook/tr/) |
-| [fof/amazon-affiliation](https://github.com/FriendsOfFlarum/amazon-affiliation) | [69](https://packagist.org/packages/fof/amazon-affiliation/stats) | [2](https://packagist.org/packages/fof/amazon-affiliation/stats) | [0](https://packagist.org/packages/fof/amazon-affiliation/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-amazon-affiliation/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-amazon-affiliation/tr/) |
-| [clarkwinkelmann/flarum-ext-email-as-display-name](https://github.com/clarkwinkelmann/flarum-ext-email-as-display-name) | [2](https://packagist.org/packages/clarkwinkelmann/flarum-ext-email-as-display-name/stats) | [2](https://packagist.org/packages/clarkwinkelmann/flarum-ext-email-as-display-name/stats) | [0](https://packagist.org/packages/clarkwinkelmann/flarum-ext-email-as-display-name/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/clarkwinkelmann-email-as-display-name/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/clarkwinkelmann-email-as-display-name/tr/) |
-| [manelizzard/flarum-ext-notify](https://github.com/manelizzard/flarum-notify) | [473](https://packagist.org/packages/manelizzard/flarum-ext-notify/stats) | [1](https://packagist.org/packages/manelizzard/flarum-ext-notify/stats) | [0](https://packagist.org/packages/manelizzard/flarum-ext-notify/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/manelizzard-notify/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/manelizzard-notify/tr/) |
-| [fof/auth-gitlab](https://github.com/FriendsOfFlarum/auth-gitlab) | [27](https://packagist.org/packages/fof/auth-gitlab/stats) | [1](https://packagist.org/packages/fof/auth-gitlab/stats) | [0](https://packagist.org/packages/fof/auth-gitlab/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-auth-gitlab/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-auth-gitlab/tr/) |
-| [fof/github-sponsors](https://github.com/FriendsOfFlarum/github-sponsors) | [6](https://packagist.org/packages/fof/github-sponsors/stats) | [1](https://packagist.org/packages/fof/github-sponsors/stats) | [0](https://packagist.org/packages/fof/github-sponsors/stats) | [![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-github-sponsors/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-github-sponsors/tr/) |
-| [migratetoflarum/itemlist-order](https://github.com/migratetoflarum/itemlist-order) | [77](https://packagist.org/packages/migratetoflarum/itemlist-order/stats) | [0](https://packagist.org/packages/migratetoflarum/itemlist-order/stats) | [0](https://packagist.org/packages/migratetoflarum/itemlist-order/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/migratetoflarum-itemlist-order/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/migratetoflarum-itemlist-order/tr/) |
-| [clarkwinkelmann/flarum-ext-carving-contest](https://github.com/clarkwinkelmann/flarum-ext-carving-contest) | [7](https://packagist.org/packages/clarkwinkelmann/flarum-ext-carving-contest/stats) | [0](https://packagist.org/packages/clarkwinkelmann/flarum-ext-carving-contest/stats) | [0](https://packagist.org/packages/clarkwinkelmann/flarum-ext-carving-contest/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/clarkwinkelmann-carving-contest/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/clarkwinkelmann-carving-contest/tr/) |
-| [dem13n/auth-odnoklassniki](https://github.com/Dem13n/auth-odnoklassniki) | [6](https://packagist.org/packages/dem13n/auth-odnoklassniki/stats) | [0](https://packagist.org/packages/dem13n/auth-odnoklassniki/stats) | [0](https://packagist.org/packages/dem13n/auth-odnoklassniki/stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/dem13n-auth-odnoklassniki/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/dem13n-auth-odnoklassniki/tr/) |
+<table>
+<thead>
+	<tr>
+		<th rowspan="2">Extension</th>
+		<th align="center" colspan="3">Downloads</th>
+		<th rowspan="2">Status</th>
+	</tr>
+	<tr>
+		<th align="center">total</th>
+		<th align="center">monthly</th>
+		<th align="center">daily</th>
+	</tr>
+</thead>
+<tbody>
+	<tr>
+		<td>[flarum/flags](https://github.com/flarum/flags)</td>
+		<td align="center">[47517](https://packagist.org/packages/flarum/flags/stats)</td>
+		<td align="center">[3109](https://packagist.org/packages/flarum/flags/stats)</td>
+		<td align="center">[101](https://packagist.org/packages/flarum/flags/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-flags/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-flags/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flarum/markdown](https://github.com/flarum/markdown)</td>
+		<td align="center">[45277](https://packagist.org/packages/flarum/markdown/stats)</td>
+		<td align="center">[2987](https://packagist.org/packages/flarum/markdown/stats)</td>
+		<td align="center">[92](https://packagist.org/packages/flarum/markdown/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-markdown/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-markdown/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flarum/emoji](https://github.com/flarum/emoji)</td>
+		<td align="center">[44806](https://packagist.org/packages/flarum/emoji/stats)</td>
+		<td align="center">[2984](https://packagist.org/packages/flarum/emoji/stats)</td>
+		<td align="center">[92](https://packagist.org/packages/flarum/emoji/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-emoji/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-emoji/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flarum/lock](https://github.com/flarum/lock)</td>
+		<td align="center">[44905](https://packagist.org/packages/flarum/lock/stats)</td>
+		<td align="center">[2974](https://packagist.org/packages/flarum/lock/stats)</td>
+		<td align="center">[92](https://packagist.org/packages/flarum/lock/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-lock/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-lock/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flarum/approval](https://github.com/flarum/approval)</td>
+		<td align="center">[46083](https://packagist.org/packages/flarum/approval/stats)</td>
+		<td align="center">[2971](https://packagist.org/packages/flarum/approval/stats)</td>
+		<td align="center">[94](https://packagist.org/packages/flarum/approval/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-approval/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-approval/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flarum/sticky](https://github.com/flarum/sticky)</td>
+		<td align="center">[44889](https://packagist.org/packages/flarum/sticky/stats)</td>
+		<td align="center">[2971](https://packagist.org/packages/flarum/sticky/stats)</td>
+		<td align="center">[92](https://packagist.org/packages/flarum/sticky/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-sticky/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-sticky/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flarum/mentions](https://github.com/flarum/mentions)</td>
+		<td align="center">[45347](https://packagist.org/packages/flarum/mentions/stats)</td>
+		<td align="center">[2967](https://packagist.org/packages/flarum/mentions/stats)</td>
+		<td align="center">[97](https://packagist.org/packages/flarum/mentions/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-mentions/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-mentions/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flarum/tags](https://github.com/flarum/tags)</td>
+		<td align="center">[45309](https://packagist.org/packages/flarum/tags/stats)</td>
+		<td align="center">[2966](https://packagist.org/packages/flarum/tags/stats)</td>
+		<td align="center">[91](https://packagist.org/packages/flarum/tags/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-tags/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-tags/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flarum/subscriptions](https://github.com/flarum/subscriptions)</td>
+		<td align="center">[44883](https://packagist.org/packages/flarum/subscriptions/stats)</td>
+		<td align="center">[2934](https://packagist.org/packages/flarum/subscriptions/stats)</td>
+		<td align="center">[96](https://packagist.org/packages/flarum/subscriptions/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-subscriptions/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-subscriptions/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flarum/suspend](https://github.com/flarum/suspend)</td>
+		<td align="center">[43670](https://packagist.org/packages/flarum/suspend/stats)</td>
+		<td align="center">[2862](https://packagist.org/packages/flarum/suspend/stats)</td>
+		<td align="center">[100](https://packagist.org/packages/flarum/suspend/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-suspend/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-suspend/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flarum/likes](https://github.com/flarum/likes)</td>
+		<td align="center">[41883](https://packagist.org/packages/flarum/likes/stats)</td>
+		<td align="center">[2779](https://packagist.org/packages/flarum/likes/stats)</td>
+		<td align="center">[92](https://packagist.org/packages/flarum/likes/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-likes/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-likes/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flarum/pusher](https://github.com/flarum/pusher)</td>
+		<td align="center">[41267](https://packagist.org/packages/flarum/pusher/stats)</td>
+		<td align="center">[2750](https://packagist.org/packages/flarum/pusher/stats)</td>
+		<td align="center">[80](https://packagist.org/packages/flarum/pusher/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-pusher/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-pusher/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flarum/auth-github](https://github.com/flarum/auth-github)</td>
+		<td align="center">[41157](https://packagist.org/packages/flarum/auth-github/stats)</td>
+		<td align="center">[2747](https://packagist.org/packages/flarum/auth-github/stats)</td>
+		<td align="center">[91](https://packagist.org/packages/flarum/auth-github/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-auth-github/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-auth-github/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flarum/auth-facebook](https://github.com/flarum/auth-facebook)</td>
+		<td align="center">[41167](https://packagist.org/packages/flarum/auth-facebook/stats)</td>
+		<td align="center">[2736](https://packagist.org/packages/flarum/auth-facebook/stats)</td>
+		<td align="center">[91](https://packagist.org/packages/flarum/auth-facebook/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-auth-facebook/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-auth-facebook/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flarum/statistics](https://github.com/flarum/statistics)</td>
+		<td align="center">[38960](https://packagist.org/packages/flarum/statistics/stats)</td>
+		<td align="center">[2735](https://packagist.org/packages/flarum/statistics/stats)</td>
+		<td align="center">[81](https://packagist.org/packages/flarum/statistics/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-statistics/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-statistics/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flarum/auth-twitter](https://github.com/flarum/auth-twitter)</td>
+		<td align="center">[40985](https://packagist.org/packages/flarum/auth-twitter/stats)</td>
+		<td align="center">[2726](https://packagist.org/packages/flarum/auth-twitter/stats)</td>
+		<td align="center">[92](https://packagist.org/packages/flarum/auth-twitter/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-auth-twitter/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-auth-twitter/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flagrow/upload](https://github.com/flagrow/upload)</td>
+		<td align="center">[24587](https://packagist.org/packages/flagrow/upload/stats)</td>
+		<td align="center">[1089](https://packagist.org/packages/flagrow/upload/stats)</td>
+		<td align="center">[24](https://packagist.org/packages/flagrow/upload/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/flagrow-upload/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/flagrow-upload/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/formatting](https://github.com/FriendsOfFlarum/formatting)</td>
+		<td align="center">[8541](https://packagist.org/packages/fof/formatting/stats)</td>
+		<td align="center">[823](https://packagist.org/packages/fof/formatting/stats)</td>
+		<td align="center">[35](https://packagist.org/packages/fof/formatting/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-formatting/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-formatting/tr/)</td>
+	</tr>
+	<tr>
+		<td>[extiverse/bazaar](https://github.com/extiverse/bazaar)</td>
+		<td align="center">[4660](https://packagist.org/packages/extiverse/bazaar/stats)</td>
+		<td align="center">[697](https://packagist.org/packages/extiverse/bazaar/stats)</td>
+		<td align="center">[45](https://packagist.org/packages/extiverse/bazaar/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/extiverse-bazaar/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/extiverse-bazaar/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/links](https://github.com/FriendsOfFlarum/links)</td>
+		<td align="center">[7659](https://packagist.org/packages/fof/links/stats)</td>
+		<td align="center">[684](https://packagist.org/packages/fof/links/stats)</td>
+		<td align="center">[25](https://packagist.org/packages/fof/links/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-links/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-links/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/user-bio](https://github.com/FriendsOfFlarum/user-bio)</td>
+		<td align="center">[8572](https://packagist.org/packages/fof/user-bio/stats)</td>
+		<td align="center">[664](https://packagist.org/packages/fof/user-bio/stats)</td>
+		<td align="center">[19](https://packagist.org/packages/fof/user-bio/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-user-bio/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-user-bio/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/polls](https://github.com/FriendsOfFlarum/polls)</td>
+		<td align="center">[4765](https://packagist.org/packages/fof/polls/stats)</td>
+		<td align="center">[651](https://packagist.org/packages/fof/polls/stats)</td>
+		<td align="center">[24](https://packagist.org/packages/fof/polls/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-polls/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-polls/tr/)</td>
+	</tr>
+	<tr>
+		<td>[v17development/flarum-seo](https://github.com/v17development/flarum-seo)</td>
+		<td align="center">[5726](https://packagist.org/packages/v17development/flarum-seo/stats)</td>
+		<td align="center">[627](https://packagist.org/packages/v17development/flarum-seo/stats)</td>
+		<td align="center">[35](https://packagist.org/packages/v17development/flarum-seo/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/v17development-seo/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/v17development-seo/tr/)</td>
+	</tr>
+	<tr>
+		<td>[michaelbelgium/flarum-discussion-views](https://github.com/MichaelBelgium/flarum-discussion-views)</td>
+		<td align="center">[10026](https://packagist.org/packages/michaelbelgium/flarum-discussion-views/stats)</td>
+		<td align="center">[575](https://packagist.org/packages/michaelbelgium/flarum-discussion-views/stats)</td>
+		<td align="center">[20](https://packagist.org/packages/michaelbelgium/flarum-discussion-views/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/michaelbelgium-discussion-views/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/michaelbelgium-discussion-views/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/pages](https://github.com/FriendsOfFlarum/pages)</td>
+		<td align="center">[8609](https://packagist.org/packages/fof/pages/stats)</td>
+		<td align="center">[444](https://packagist.org/packages/fof/pages/stats)</td>
+		<td align="center">[15](https://packagist.org/packages/fof/pages/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-pages/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-pages/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/follow-tags](https://github.com/FriendsOfFlarum/follow-tags)</td>
+		<td align="center">[3809](https://packagist.org/packages/fof/follow-tags/stats)</td>
+		<td align="center">[434](https://packagist.org/packages/fof/follow-tags/stats)</td>
+		<td align="center">[13](https://packagist.org/packages/fof/follow-tags/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-follow-tags/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-follow-tags/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/reactions](https://github.com/FriendsOfFlarum/reactions)</td>
+		<td align="center">[3589](https://packagist.org/packages/fof/reactions/stats)</td>
+		<td align="center">[401](https://packagist.org/packages/fof/reactions/stats)</td>
+		<td align="center">[24](https://packagist.org/packages/fof/reactions/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-reactions/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-reactions/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/user-directory](https://github.com/FriendsOfFlarum/user-directory)</td>
+		<td align="center">[3178](https://packagist.org/packages/fof/user-directory/stats)</td>
+		<td align="center">[388](https://packagist.org/packages/fof/user-directory/stats)</td>
+		<td align="center">[28](https://packagist.org/packages/fof/user-directory/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-user-directory/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-user-directory/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/spamblock](https://github.com/FriendsOfFlarum/spamblock)</td>
+		<td align="center">[4822](https://packagist.org/packages/fof/spamblock/stats)</td>
+		<td align="center">[383](https://packagist.org/packages/fof/spamblock/stats)</td>
+		<td align="center">[9](https://packagist.org/packages/fof/spamblock/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-spamblock/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-spamblock/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/merge-discussions](https://github.com/FriendsOfFlarum/merge-discussions)</td>
+		<td align="center">[5416](https://packagist.org/packages/fof/merge-discussions/stats)</td>
+		<td align="center">[382](https://packagist.org/packages/fof/merge-discussions/stats)</td>
+		<td align="center">[16](https://packagist.org/packages/fof/merge-discussions/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-merge-discussions/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-merge-discussions/tr/)</td>
+	</tr>
+	<tr>
+		<td>[wiwatsrt/flarum-ext-best-answer](https://github.com/wiwatsrt/flarum-ext-best-answer)</td>
+		<td align="center">[12293](https://packagist.org/packages/wiwatsrt/flarum-ext-best-answer/stats)</td>
+		<td align="center">[381](https://packagist.org/packages/wiwatsrt/flarum-ext-best-answer/stats)</td>
+		<td align="center">[13](https://packagist.org/packages/wiwatsrt/flarum-ext-best-answer/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/wiwatsrt-best-answer/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/wiwatsrt-best-answer/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/split](https://github.com/FriendsOfFlarum/split)</td>
+		<td align="center">[3615](https://packagist.org/packages/fof/split/stats)</td>
+		<td align="center">[368](https://packagist.org/packages/fof/split/stats)</td>
+		<td align="center">[18](https://packagist.org/packages/fof/split/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-split/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-split/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flagrow/impersonate](https://github.com/flagrow/impersonate)</td>
+		<td align="center">[4984](https://packagist.org/packages/flagrow/impersonate/stats)</td>
+		<td align="center">[356](https://packagist.org/packages/flagrow/impersonate/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/flagrow/impersonate/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/flagrow-impersonate/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/flagrow-impersonate/tr/)</td>
+	</tr>
+	<tr>
+		<td>[clarkwinkelmann/flarum-ext-emojionearea](https://github.com/clarkwinkelmann/flarum-ext-emojionearea)</td>
+		<td align="center">[7683](https://packagist.org/packages/clarkwinkelmann/flarum-ext-emojionearea/stats)</td>
+		<td align="center">[334](https://packagist.org/packages/clarkwinkelmann/flarum-ext-emojionearea/stats)</td>
+		<td align="center">[14](https://packagist.org/packages/clarkwinkelmann/flarum-ext-emojionearea/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/clarkwinkelmann-emojionearea/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/clarkwinkelmann-emojionearea/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/byobu](https://github.com/FriendsOfFlarum/byobu)</td>
+		<td align="center">[4073](https://packagist.org/packages/fof/byobu/stats)</td>
+		<td align="center">[325](https://packagist.org/packages/fof/byobu/stats)</td>
+		<td align="center">[14](https://packagist.org/packages/fof/byobu/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-byobu/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-byobu/tr/)</td>
+	</tr>
+	<tr>
+		<td>[antoinefr/flarum-ext-online](https://github.com/AntoineFr/flarum-ext-online)</td>
+		<td align="center">[3548](https://packagist.org/packages/antoinefr/flarum-ext-online/stats)</td>
+		<td align="center">[318](https://packagist.org/packages/antoinefr/flarum-ext-online/stats)</td>
+		<td align="center">[14](https://packagist.org/packages/antoinefr/flarum-ext-online/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/antoinefr-online/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/antoinefr-online/tr/)</td>
+	</tr>
+	<tr>
+		<td>[reflar/level-ranks](https://github.com/ReFlar/level-ranks)</td>
+		<td align="center">[3784](https://packagist.org/packages/reflar/level-ranks/stats)</td>
+		<td align="center">[316](https://packagist.org/packages/reflar/level-ranks/stats)</td>
+		<td align="center">[21](https://packagist.org/packages/reflar/level-ranks/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/reflar-level-ranks/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/reflar-level-ranks/tr/)</td>
+	</tr>
+	<tr>
+		<td>[datitisev/flarum-ext-dashboard](https://github.com/datitisev/flarum-ext-dashboard)</td>
+		<td align="center">[7020](https://packagist.org/packages/datitisev/flarum-ext-dashboard/stats)</td>
+		<td align="center">[310](https://packagist.org/packages/datitisev/flarum-ext-dashboard/stats)</td>
+		<td align="center">[2](https://packagist.org/packages/datitisev/flarum-ext-dashboard/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/datitisev-dashboard/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/datitisev-dashboard/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/ignore-users](https://github.com/FriendsOfFlarum/ignore-users)</td>
+		<td align="center">[2762](https://packagist.org/packages/fof/ignore-users/stats)</td>
+		<td align="center">[291](https://packagist.org/packages/fof/ignore-users/stats)</td>
+		<td align="center">[6](https://packagist.org/packages/fof/ignore-users/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-ignore-users/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-ignore-users/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/prevent-necrobumping](https://github.com/FriendsOfFlarum/prevent-necrobumping)</td>
+		<td align="center">[2566](https://packagist.org/packages/fof/prevent-necrobumping/stats)</td>
+		<td align="center">[284](https://packagist.org/packages/fof/prevent-necrobumping/stats)</td>
+		<td align="center">[2](https://packagist.org/packages/fof/prevent-necrobumping/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-prevent-necrobumping/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-prevent-necrobumping/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/recaptcha](https://github.com/FriendsOfFlarum/recaptcha)</td>
+		<td align="center">[2318](https://packagist.org/packages/fof/recaptcha/stats)</td>
+		<td align="center">[276](https://packagist.org/packages/fof/recaptcha/stats)</td>
+		<td align="center">[24](https://packagist.org/packages/fof/recaptcha/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-recaptcha/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-recaptcha/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flagrow/flarum-ext-analytics](https://github.com/flagrow/analytics)</td>
+		<td align="center">[10745](https://packagist.org/packages/flagrow/flarum-ext-analytics/stats)</td>
+		<td align="center">[268](https://packagist.org/packages/flagrow/flarum-ext-analytics/stats)</td>
+		<td align="center">[13](https://packagist.org/packages/flagrow/flarum-ext-analytics/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/flagrow-analytics/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/flagrow-analytics/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/socialprofile](https://github.com/FriendsOfFlarum/socialprofile)</td>
+		<td align="center">[2373](https://packagist.org/packages/fof/socialprofile/stats)</td>
+		<td align="center">[267](https://packagist.org/packages/fof/socialprofile/stats)</td>
+		<td align="center">[18](https://packagist.org/packages/fof/socialprofile/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-socialprofile/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-socialprofile/tr/)</td>
+	</tr>
+	<tr>
+		<td>[matteocontrini/flarum-imgur-upload](https://github.com/matteocontrini/flarum-imgur-upload)</td>
+		<td align="center">[1710](https://packagist.org/packages/matteocontrini/flarum-imgur-upload/stats)</td>
+		<td align="center">[240](https://packagist.org/packages/matteocontrini/flarum-imgur-upload/stats)</td>
+		<td align="center">[4](https://packagist.org/packages/matteocontrini/flarum-imgur-upload/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/matteocontrini-imgur-upload/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/matteocontrini-imgur-upload/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/share-social](https://github.com/FriendsOfFlarum/share-social)</td>
+		<td align="center">[1257](https://packagist.org/packages/fof/share-social/stats)</td>
+		<td align="center">[240](https://packagist.org/packages/fof/share-social/stats)</td>
+		<td align="center">[17](https://packagist.org/packages/fof/share-social/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-share-social/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-share-social/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flagrow/ads](https://github.com/FriendsOfFlarum/ads)</td>
+		<td align="center">[5074](https://packagist.org/packages/flagrow/ads/stats)</td>
+		<td align="center">[232](https://packagist.org/packages/flagrow/ads/stats)</td>
+		<td align="center">[11](https://packagist.org/packages/flagrow/ads/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/flagrow-ads/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/flagrow-ads/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/nightmode](https://github.com/FriendsOfFlarum/nightmode)</td>
+		<td align="center">[929](https://packagist.org/packages/fof/nightmode/stats)</td>
+		<td align="center">[216](https://packagist.org/packages/fof/nightmode/stats)</td>
+		<td align="center">[24](https://packagist.org/packages/fof/nightmode/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-nightmode/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-nightmode/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/gamification](https://github.com/FriendsOfFlarum/gamification)</td>
+		<td align="center">[1260](https://packagist.org/packages/fof/gamification/stats)</td>
+		<td align="center">[206](https://packagist.org/packages/fof/gamification/stats)</td>
+		<td align="center">[5](https://packagist.org/packages/fof/gamification/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-gamification/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-gamification/tr/)</td>
+	</tr>
+	<tr>
+		<td>[michaelbelgium/flarum-profile-views](https://github.com/MichaelBelgium/flarum-profile-views)</td>
+		<td align="center">[3079](https://packagist.org/packages/michaelbelgium/flarum-profile-views/stats)</td>
+		<td align="center">[205](https://packagist.org/packages/michaelbelgium/flarum-profile-views/stats)</td>
+		<td align="center">[5](https://packagist.org/packages/michaelbelgium/flarum-profile-views/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/michaelbelgium-profile-views/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/michaelbelgium-profile-views/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/linguist](https://github.com/FriendsOfFlarum/linguist)</td>
+		<td align="center">[1033](https://packagist.org/packages/fof/linguist/stats)</td>
+		<td align="center">[197](https://packagist.org/packages/fof/linguist/stats)</td>
+		<td align="center">[7](https://packagist.org/packages/fof/linguist/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-linguist/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-linguist/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/drafts](https://github.com/FriendsOfFlarum/drafts)</td>
+		<td align="center">[1421](https://packagist.org/packages/fof/drafts/stats)</td>
+		<td align="center">[168](https://packagist.org/packages/fof/drafts/stats)</td>
+		<td align="center">[10](https://packagist.org/packages/fof/drafts/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-drafts/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-drafts/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/pretty-mail](https://github.com/FriendsOfFlarum/pretty-mail)</td>
+		<td align="center">[837](https://packagist.org/packages/fof/pretty-mail/stats)</td>
+		<td align="center">[161](https://packagist.org/packages/fof/pretty-mail/stats)</td>
+		<td align="center">[15](https://packagist.org/packages/fof/pretty-mail/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-pretty-mail/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-pretty-mail/tr/)</td>
+	</tr>
+	<tr>
+		<td>[kilowhat/flarum-ext-mailing](https://github.com/kilowhat/flarum-ext-mailing)</td>
+		<td align="center">[976](https://packagist.org/packages/kilowhat/flarum-ext-mailing/stats)</td>
+		<td align="center">[157](https://packagist.org/packages/kilowhat/flarum-ext-mailing/stats)</td>
+		<td align="center">[10](https://packagist.org/packages/kilowhat/flarum-ext-mailing/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/kilowhat-mailing/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/kilowhat-mailing/tr/)</td>
+	</tr>
+	<tr>
+		<td>[saleksin/flarum-auth-google](https://github.com/saleksin/flarum-auth-google)</td>
+		<td align="center">[1387](https://packagist.org/packages/saleksin/flarum-auth-google/stats)</td>
+		<td align="center">[147](https://packagist.org/packages/saleksin/flarum-auth-google/stats)</td>
+		<td align="center">[12](https://packagist.org/packages/saleksin/flarum-auth-google/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/saleksin-auth-google/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/saleksin-auth-google/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/default-group](https://github.com/FriendsOfFlarum/default-group)</td>
+		<td align="center">[2555](https://packagist.org/packages/fof/default-group/stats)</td>
+		<td align="center">[145](https://packagist.org/packages/fof/default-group/stats)</td>
+		<td align="center">[10](https://packagist.org/packages/fof/default-group/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-default-group/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-default-group/tr/)</td>
+	</tr>
+	<tr>
+		<td>[zerosonesfun/announce](https://github.com/zerosonesfun/announce)</td>
+		<td align="center">[928](https://packagist.org/packages/zerosonesfun/announce/stats)</td>
+		<td align="center">[141](https://packagist.org/packages/zerosonesfun/announce/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/zerosonesfun/announce/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/zerosonesfun-announce/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/zerosonesfun-announce/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/terms](https://github.com/FriendsOfFlarum/terms)</td>
+		<td align="center">[536](https://packagist.org/packages/fof/terms/stats)</td>
+		<td align="center">[132](https://packagist.org/packages/fof/terms/stats)</td>
+		<td align="center">[3](https://packagist.org/packages/fof/terms/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-terms/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-terms/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/masquerade](https://github.com/FriendsOfFlarum/masquerade)</td>
+		<td align="center">[1076](https://packagist.org/packages/fof/masquerade/stats)</td>
+		<td align="center">[130](https://packagist.org/packages/fof/masquerade/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/fof/masquerade/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-masquerade/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-masquerade/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/best-answer](https://github.com/FriendsOfFlarum/best-answer)</td>
+		<td align="center">[452](https://packagist.org/packages/fof/best-answer/stats)</td>
+		<td align="center">[125](https://packagist.org/packages/fof/best-answer/stats)</td>
+		<td align="center">[12](https://packagist.org/packages/fof/best-answer/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-best-answer/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-best-answer/tr/)</td>
+	</tr>
+	<tr>
+		<td>[antoinefr/flarum-ext-money](https://github.com/AntoineFr/flarum-ext-money)</td>
+		<td align="center">[2994](https://packagist.org/packages/antoinefr/flarum-ext-money/stats)</td>
+		<td align="center">[123](https://packagist.org/packages/antoinefr/flarum-ext-money/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/antoinefr/flarum-ext-money/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/antoinefr-money/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/antoinefr-money/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/transliterator](https://github.com/FriendsOfFlarum/transliterator)</td>
+		<td align="center">[1387](https://packagist.org/packages/fof/transliterator/stats)</td>
+		<td align="center">[120](https://packagist.org/packages/fof/transliterator/stats)</td>
+		<td align="center">[13](https://packagist.org/packages/fof/transliterator/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-transliterator/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-transliterator/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/auth-discord](https://github.com/FriendsOfFlarum/auth-discord)</td>
+		<td align="center">[786](https://packagist.org/packages/fof/auth-discord/stats)</td>
+		<td align="center">[118](https://packagist.org/packages/fof/auth-discord/stats)</td>
+		<td align="center">[15](https://packagist.org/packages/fof/auth-discord/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-auth-discord/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-auth-discord/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/disposable-emails](https://github.com/FriendsOfFlarum/disposable-emails)</td>
+		<td align="center">[751](https://packagist.org/packages/fof/disposable-emails/stats)</td>
+		<td align="center">[118](https://packagist.org/packages/fof/disposable-emails/stats)</td>
+		<td align="center">[2](https://packagist.org/packages/fof/disposable-emails/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-disposable-emails/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-disposable-emails/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/forum-statistics-widget](https://github.com/FriendsOfFlarum/forum-statistics-widget)</td>
+		<td align="center">[172](https://packagist.org/packages/fof/forum-statistics-widget/stats)</td>
+		<td align="center">[116](https://packagist.org/packages/fof/forum-statistics-widget/stats)</td>
+		<td align="center">[23](https://packagist.org/packages/fof/forum-statistics-widget/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-forum-statistics-widget/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-forum-statistics-widget/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/ban-ips](https://github.com/FriendsOfFlarum/ban-ips)</td>
+		<td align="center">[895](https://packagist.org/packages/fof/ban-ips/stats)</td>
+		<td align="center">[114](https://packagist.org/packages/fof/ban-ips/stats)</td>
+		<td align="center">[5](https://packagist.org/packages/fof/ban-ips/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-ban-ips/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-ban-ips/tr/)</td>
+	</tr>
+	<tr>
+		<td>[sycho/flarum-profile-cover](https://github.com/SychO9/flarum-profile-cover)</td>
+		<td align="center">[483](https://packagist.org/packages/sycho/flarum-profile-cover/stats)</td>
+		<td align="center">[100](https://packagist.org/packages/sycho/flarum-profile-cover/stats)</td>
+		<td align="center">[2](https://packagist.org/packages/sycho/flarum-profile-cover/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/sycho-profile-cover/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/sycho-profile-cover/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/secure-https](https://github.com/FriendsOfFlarum/secure-https)</td>
+		<td align="center">[1498](https://packagist.org/packages/fof/secure-https/stats)</td>
+		<td align="center">[96](https://packagist.org/packages/fof/secure-https/stats)</td>
+		<td align="center">[4](https://packagist.org/packages/fof/secure-https/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-secure-https/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-secure-https/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/sentry](https://github.com/FriendsOfFlarum/sentry)</td>
+		<td align="center">[848](https://packagist.org/packages/fof/sentry/stats)</td>
+		<td align="center">[95](https://packagist.org/packages/fof/sentry/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/fof/sentry/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-sentry/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-sentry/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/username-request](https://github.com/FriendsOfFlarum/username-request)</td>
+		<td align="center">[744](https://packagist.org/packages/fof/username-request/stats)</td>
+		<td align="center">[89](https://packagist.org/packages/fof/username-request/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/fof/username-request/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-username-request/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-username-request/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/subscribed](https://github.com/FriendsOfFlarum/subscribed)</td>
+		<td align="center">[734](https://packagist.org/packages/fof/subscribed/stats)</td>
+		<td align="center">[83](https://packagist.org/packages/fof/subscribed/stats)</td>
+		<td align="center">[11](https://packagist.org/packages/fof/subscribed/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-subscribed/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-subscribed/tr/)</td>
+	</tr>
+	<tr>
+		<td>[nikovonlas/flarum-ext-web-push](https://github.com/NikoVonLas/flarum-ext-web-push)</td>
+		<td align="center">[293](https://packagist.org/packages/nikovonlas/flarum-ext-web-push/stats)</td>
+		<td align="center">[82](https://packagist.org/packages/nikovonlas/flarum-ext-web-push/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/nikovonlas/flarum-ext-web-push/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/nikovonlas-web-push/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/nikovonlas-web-push/tr/)</td>
+	</tr>
+	<tr>
+		<td>[reflar/doorman](https://github.com/FriendsOfFlarum/doorman)</td>
+		<td align="center">[1494](https://packagist.org/packages/reflar/doorman/stats)</td>
+		<td align="center">[81](https://packagist.org/packages/reflar/doorman/stats)</td>
+		<td align="center">[2](https://packagist.org/packages/reflar/doorman/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/reflar-doorman/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/reflar-doorman/tr/)</td>
+	</tr>
+	<tr>
+		<td>[reflar/cookie-consent](https://github.com/ReFlar/cookie-consent)</td>
+		<td align="center">[948](https://packagist.org/packages/reflar/cookie-consent/stats)</td>
+		<td align="center">[81](https://packagist.org/packages/reflar/cookie-consent/stats)</td>
+		<td align="center">[9](https://packagist.org/packages/reflar/cookie-consent/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/reflar-cookie-consent/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/reflar-cookie-consent/tr/)</td>
+	</tr>
+	<tr>
+		<td>[amaurycarrade/flarum-ext-syndication](https://github.com/AmauryCarrade/flarum-ext-syndication)</td>
+		<td align="center">[2420](https://packagist.org/packages/amaurycarrade/flarum-ext-syndication/stats)</td>
+		<td align="center">[79](https://packagist.org/packages/amaurycarrade/flarum-ext-syndication/stats)</td>
+		<td align="center">[4](https://packagist.org/packages/amaurycarrade/flarum-ext-syndication/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/amaurycarrade-syndication/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/amaurycarrade-syndication/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/stopforumspam](https://github.com/FriendsOfFlarum/stopforumspam)</td>
+		<td align="center">[741](https://packagist.org/packages/fof/stopforumspam/stats)</td>
+		<td align="center">[76](https://packagist.org/packages/fof/stopforumspam/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/fof/stopforumspam/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-stopforumspam/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-stopforumspam/tr/)</td>
+	</tr>
+	<tr>
+		<td>[clarkwinkelmann/flarum-ext-status](https://github.com/clarkwinkelmann/flarum-ext-status)</td>
+		<td align="center">[196](https://packagist.org/packages/clarkwinkelmann/flarum-ext-status/stats)</td>
+		<td align="center">[76](https://packagist.org/packages/clarkwinkelmann/flarum-ext-status/stats)</td>
+		<td align="center">[13](https://packagist.org/packages/clarkwinkelmann/flarum-ext-status/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/clarkwinkelmann-status/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/clarkwinkelmann-status/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/custom-footer](https://github.com/FriendsOfFlarum/custom-footer)</td>
+		<td align="center">[974](https://packagist.org/packages/fof/custom-footer/stats)</td>
+		<td align="center">[75](https://packagist.org/packages/fof/custom-footer/stats)</td>
+		<td align="center">[2](https://packagist.org/packages/fof/custom-footer/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-custom-footer/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-custom-footer/tr/)</td>
+	</tr>
+	<tr>
+		<td>[tituspijean/flarum-ext-auth-ssowat](https://github.com/tituspijean/flarum-ext-auth-ssowat)</td>
+		<td align="center">[2366](https://packagist.org/packages/tituspijean/flarum-ext-auth-ssowat/stats)</td>
+		<td align="center">[74](https://packagist.org/packages/tituspijean/flarum-ext-auth-ssowat/stats)</td>
+		<td align="center">[2](https://packagist.org/packages/tituspijean/flarum-ext-auth-ssowat/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/tituspijean-auth-ssowat/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/tituspijean-auth-ssowat/tr/)</td>
+	</tr>
+	<tr>
+		<td>[reflar/twofactor](https://github.com/ReFlar/twofactor)</td>
+		<td align="center">[859](https://packagist.org/packages/reflar/twofactor/stats)</td>
+		<td align="center">[73](https://packagist.org/packages/reflar/twofactor/stats)</td>
+		<td align="center">[3](https://packagist.org/packages/reflar/twofactor/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/reflar-twofactor/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/reflar-twofactor/tr/)</td>
+	</tr>
+	<tr>
+		<td>[xelson/flarum-ext-chat](https://github.com/Xelson/flarum-ext-chat)</td>
+		<td align="center">[70](https://packagist.org/packages/xelson/flarum-ext-chat/stats)</td>
+		<td align="center">[70](https://packagist.org/packages/xelson/flarum-ext-chat/stats)</td>
+		<td align="center">[6](https://packagist.org/packages/xelson/flarum-ext-chat/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/xelson-chat/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/xelson-chat/tr/)</td>
+	</tr>
+	<tr>
+		<td>[squeevee/flarum-ext-fancybox](https://github.com/squeevee/flarum-ext-fancybox)</td>
+		<td align="center">[681](https://packagist.org/packages/squeevee/flarum-ext-fancybox/stats)</td>
+		<td align="center">[67](https://packagist.org/packages/squeevee/flarum-ext-fancybox/stats)</td>
+		<td align="center">[2](https://packagist.org/packages/squeevee/flarum-ext-fancybox/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/squeevee-fancybox/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/squeevee-fancybox/tr/)</td>
+	</tr>
+	<tr>
+		<td>[clarkwinkelmann/flarum-ext-author-change](https://github.com/clarkwinkelmann/flarum-ext-author-change)</td>
+		<td align="center">[297](https://packagist.org/packages/clarkwinkelmann/flarum-ext-author-change/stats)</td>
+		<td align="center">[61](https://packagist.org/packages/clarkwinkelmann/flarum-ext-author-change/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/clarkwinkelmann/flarum-ext-author-change/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/clarkwinkelmann-author-change/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/clarkwinkelmann-author-change/tr/)</td>
+	</tr>
+	<tr>
+		<td>[reflar/webhooks](https://github.com/ReFlar/webhooks)</td>
+		<td align="center">[857](https://packagist.org/packages/reflar/webhooks/stats)</td>
+		<td align="center">[58](https://packagist.org/packages/reflar/webhooks/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/reflar/webhooks/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/reflar-webhooks/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/reflar-webhooks/tr/)</td>
+	</tr>
+	<tr>
+		<td>[the-turk/flarum-mathren](https://github.com/the-turk/flarum-mathren)</td>
+		<td align="center">[58](https://packagist.org/packages/the-turk/flarum-mathren/stats)</td>
+		<td align="center">[58](https://packagist.org/packages/the-turk/flarum-mathren/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/the-turk/flarum-mathren/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/the-turk-mathren/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/the-turk-mathren/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/frontpage](https://github.com/FriendsOfFlarum/frontpage)</td>
+		<td align="center">[671](https://packagist.org/packages/fof/frontpage/stats)</td>
+		<td align="center">[56](https://packagist.org/packages/fof/frontpage/stats)</td>
+		<td align="center">[3](https://packagist.org/packages/fof/frontpage/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-frontpage/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-frontpage/tr/)</td>
+	</tr>
+	<tr>
+		<td>[kvothe/reply-to-see](https://github.com/oaklinq/flarum-ext-reply2see)</td>
+		<td align="center">[559](https://packagist.org/packages/kvothe/reply-to-see/stats)</td>
+		<td align="center">[56](https://packagist.org/packages/kvothe/reply-to-see/stats)</td>
+		<td align="center">[12](https://packagist.org/packages/kvothe/reply-to-see/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/kvothe-reply-to-see/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/kvothe-reply-to-see/tr/)</td>
+	</tr>
+	<tr>
+		<td>[kvothe/keyboard-shortcuts](https://github.com/oaklinq/flarum-ext-keyboard-shortcuts)</td>
+		<td align="center">[273](https://packagist.org/packages/kvothe/keyboard-shortcuts/stats)</td>
+		<td align="center">[54](https://packagist.org/packages/kvothe/keyboard-shortcuts/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/kvothe/keyboard-shortcuts/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/kvothe-keyboard-shortcuts/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/kvothe-keyboard-shortcuts/tr/)</td>
+	</tr>
+	<tr>
+		<td>[ziymed/backtowebsite](https://github.com/ziymed/BackToWebsite)</td>
+		<td align="center">[474](https://packagist.org/packages/ziymed/backtowebsite/stats)</td>
+		<td align="center">[50](https://packagist.org/packages/ziymed/backtowebsite/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/ziymed/backtowebsite/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/ziymed-backtowebsite/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/ziymed-backtowebsite/tr/)</td>
+	</tr>
+	<tr>
+		<td>[maicol07/flarum-ext-sso](https://github.com/maicol07/flarum-ext-sso)</td>
+		<td align="center">[158](https://packagist.org/packages/maicol07/flarum-ext-sso/stats)</td>
+		<td align="center">[48](https://packagist.org/packages/maicol07/flarum-ext-sso/stats)</td>
+		<td align="center">[4](https://packagist.org/packages/maicol07/flarum-ext-sso/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/maicol07-sso/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/maicol07-sso/tr/)</td>
+	</tr>
+	<tr>
+		<td>[nomiscz/flarum-ext-auth-linkedin](https://github.com/NomisCZ/flarum-ext-auth-linkedin)</td>
+		<td align="center">[112](https://packagist.org/packages/nomiscz/flarum-ext-auth-linkedin/stats)</td>
+		<td align="center">[48](https://packagist.org/packages/nomiscz/flarum-ext-auth-linkedin/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/nomiscz/flarum-ext-auth-linkedin/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/nomiscz-auth-linkedin/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/nomiscz-auth-linkedin/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flagrow/mason](https://github.com/flagrow/mason)</td>
+		<td align="center">[1617](https://packagist.org/packages/flagrow/mason/stats)</td>
+		<td align="center">[47](https://packagist.org/packages/flagrow/mason/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/flagrow/mason/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/flagrow-mason/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/flagrow-mason/tr/)</td>
+	</tr>
+	<tr>
+		<td>[dem13n/nickname-changer](https://github.com/Dem13n/nickname-changer)</td>
+		<td align="center">[333](https://packagist.org/packages/dem13n/nickname-changer/stats)</td>
+		<td align="center">[45](https://packagist.org/packages/dem13n/nickname-changer/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/dem13n/nickname-changer/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/dem13n-nickname-changer/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/dem13n-nickname-changer/tr/)</td>
+	</tr>
+	<tr>
+		<td>[dem13n/auth-yandex](https://github.com/Dem13n/auth-yandex)</td>
+		<td align="center">[107](https://packagist.org/packages/dem13n/auth-yandex/stats)</td>
+		<td align="center">[45](https://packagist.org/packages/dem13n/auth-yandex/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/dem13n/auth-yandex/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/dem13n-auth-yandex/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/dem13n-auth-yandex/tr/)</td>
+	</tr>
+	<tr>
+		<td>[nomiscz/flarum-ext-auth-steam](https://github.com/NomisCZ/flarum-ext-auth-steam)</td>
+		<td align="center">[356](https://packagist.org/packages/nomiscz/flarum-ext-auth-steam/stats)</td>
+		<td align="center">[40](https://packagist.org/packages/nomiscz/flarum-ext-auth-steam/stats)</td>
+		<td align="center">[3](https://packagist.org/packages/nomiscz/flarum-ext-auth-steam/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/nomiscz-auth-steam/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/nomiscz-auth-steam/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/geoip](https://github.com/FriendsOfFlarum/geoip)</td>
+		<td align="center">[440](https://packagist.org/packages/fof/geoip/stats)</td>
+		<td align="center">[39](https://packagist.org/packages/fof/geoip/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/fof/geoip/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-geoip/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-geoip/tr/)</td>
+	</tr>
+	<tr>
+		<td>[veriael/markdown](https://github.com/Veriael/markdown)</td>
+		<td align="center">[89](https://packagist.org/packages/veriael/markdown/stats)</td>
+		<td align="center">[38](https://packagist.org/packages/veriael/markdown/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/veriael/markdown/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/veriael-markdown/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/veriael-markdown/tr/)</td>
+	</tr>
+	<tr>
+		<td>[kvothe/signup-button](https://github.com/oaklinq/flarum-signup-button)</td>
+		<td align="center">[454](https://packagist.org/packages/kvothe/signup-button/stats)</td>
+		<td align="center">[34](https://packagist.org/packages/kvothe/signup-button/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/kvothe/signup-button/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/kvothe-signup-button/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/kvothe-signup-button/tr/)</td>
+	</tr>
+	<tr>
+		<td>[zhishiq/flarum-redis](https://github.com/ZhiShiQ/FlarumRedis)</td>
+		<td align="center">[338](https://packagist.org/packages/zhishiq/flarum-redis/stats)</td>
+		<td align="center">[33](https://packagist.org/packages/zhishiq/flarum-redis/stats)</td>
+		<td align="center">[2](https://packagist.org/packages/zhishiq/flarum-redis/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/zhishiq-redis/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/zhishiq-redis/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flarum/akismet](https://github.com/flarum/akismet)</td>
+		<td align="center">[6213](https://packagist.org/packages/flarum/akismet/stats)</td>
+		<td align="center">[31](https://packagist.org/packages/flarum/akismet/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/flarum/akismet/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum/tr/flarum-akismet/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-akismet/tr/)</td>
+	</tr>
+	<tr>
+		<td>[zhishiq/flarum-queue](https://github.com/ZhiShiQ/FlarumQueue)</td>
+		<td align="center">[234](https://packagist.org/packages/zhishiq/flarum-queue/stats)</td>
+		<td align="center">[31](https://packagist.org/packages/zhishiq/flarum-queue/stats)</td>
+		<td align="center">[2](https://packagist.org/packages/zhishiq/flarum-queue/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/zhishiq-queue/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/zhishiq-queue/tr/)</td>
+	</tr>
+	<tr>
+		<td>[irony/flarum-ext-login2see](https://github.com/892768447/flarum-ext-login2see)</td>
+		<td align="center">[97](https://packagist.org/packages/irony/flarum-ext-login2see/stats)</td>
+		<td align="center">[31](https://packagist.org/packages/irony/flarum-ext-login2see/stats)</td>
+		<td align="center">[9](https://packagist.org/packages/irony/flarum-ext-login2see/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/irony-login2see/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/irony-login2see/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/pwned-passwords](https://github.com/FriendsOfFlarum/pwned-passwords)</td>
+		<td align="center">[46](https://packagist.org/packages/fof/pwned-passwords/stats)</td>
+		<td align="center">[31](https://packagist.org/packages/fof/pwned-passwords/stats)</td>
+		<td align="center">[2](https://packagist.org/packages/fof/pwned-passwords/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-pwned-passwords/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-pwned-passwords/tr/)</td>
+	</tr>
+	<tr>
+		<td>[dem13n/quad-theme](https://github.com/Dem13n/quad-theme)</td>
+		<td align="center">[31](https://packagist.org/packages/dem13n/quad-theme/stats)</td>
+		<td align="center">[31](https://packagist.org/packages/dem13n/quad-theme/stats)</td>
+		<td align="center">[5](https://packagist.org/packages/dem13n/quad-theme/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/dem13n-quad-theme/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/dem13n-quad-theme/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/html-errors](https://github.com/FriendsOfFlarum/html-errors)</td>
+		<td align="center">[58](https://packagist.org/packages/fof/html-errors/stats)</td>
+		<td align="center">[30](https://packagist.org/packages/fof/html-errors/stats)</td>
+		<td align="center">[10](https://packagist.org/packages/fof/html-errors/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-html-errors/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-html-errors/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flagrow/fonts](https://github.com/flagrow/fonts)</td>
+		<td align="center">[1310](https://packagist.org/packages/flagrow/fonts/stats)</td>
+		<td align="center">[26](https://packagist.org/packages/flagrow/fonts/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/flagrow/fonts/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/flagrow-fonts/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/flagrow-fonts/tr/)</td>
+	</tr>
+	<tr>
+		<td>[zhishiq/flarum-pusher](https://github.com/ZhiShiQ/FlarumPusher)</td>
+		<td align="center">[192](https://packagist.org/packages/zhishiq/flarum-pusher/stats)</td>
+		<td align="center">[25](https://packagist.org/packages/zhishiq/flarum-pusher/stats)</td>
+		<td align="center">[2](https://packagist.org/packages/zhishiq/flarum-pusher/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/zhishiq-pusher/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/zhishiq-pusher/tr/)</td>
+	</tr>
+	<tr>
+		<td>[clarkwinkelmann/catch-the-fish](https://github.com/clarkwinkelmann/catch-the-fish)</td>
+		<td align="center">[164](https://packagist.org/packages/clarkwinkelmann/catch-the-fish/stats)</td>
+		<td align="center">[24](https://packagist.org/packages/clarkwinkelmann/catch-the-fish/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/clarkwinkelmann/catch-the-fish/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/clarkwinkelmann-catch-the-fish/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/clarkwinkelmann-catch-the-fish/tr/)</td>
+	</tr>
+	<tr>
+		<td>[michaelbelgium/mybb-to-flarum](https://github.com/MichaelBelgium/mybb_to_flarum)</td>
+		<td align="center">[146](https://packagist.org/packages/michaelbelgium/mybb-to-flarum/stats)</td>
+		<td align="center">[24](https://packagist.org/packages/michaelbelgium/mybb-to-flarum/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/michaelbelgium/mybb-to-flarum/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/michaelbelgium-mybb-to-flarum/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/michaelbelgium-mybb-to-flarum/tr/)</td>
+	</tr>
+	<tr>
+		<td>[migratetoflarum/fake-data](https://github.com/migratetoflarum/fake-data)</td>
+		<td align="center">[150](https://packagist.org/packages/migratetoflarum/fake-data/stats)</td>
+		<td align="center">[23](https://packagist.org/packages/migratetoflarum/fake-data/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/migratetoflarum/fake-data/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/migratetoflarum-fake-data/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/migratetoflarum-fake-data/tr/)</td>
+	</tr>
+	<tr>
+		<td>[dotronglong/flarum-hide-me](https://github.com/dotronglong/flarum-hide-me)</td>
+		<td align="center">[29](https://packagist.org/packages/dotronglong/flarum-hide-me/stats)</td>
+		<td align="center">[23](https://packagist.org/packages/dotronglong/flarum-hide-me/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/dotronglong/flarum-hide-me/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/dotronglong-hide-me/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/dotronglong-hide-me/tr/)</td>
+	</tr>
+	<tr>
+		<td>[tpokorra/flarum-ext-post-notification](https://github.com/tpokorra/flarum-ext-post-notification)</td>
+		<td align="center">[177](https://packagist.org/packages/tpokorra/flarum-ext-post-notification/stats)</td>
+		<td align="center">[22](https://packagist.org/packages/tpokorra/flarum-ext-post-notification/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/tpokorra/flarum-ext-post-notification/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/tpokorra-post-notification/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/tpokorra-post-notification/tr/)</td>
+	</tr>
+	<tr>
+		<td>[tank/perspective](https://github.com/tankerkiller125/flarum-perspective)</td>
+		<td align="center">[139](https://packagist.org/packages/tank/perspective/stats)</td>
+		<td align="center">[22](https://packagist.org/packages/tank/perspective/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/tank/perspective/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/tank-perspective/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/tank-perspective/tr/)</td>
+	</tr>
+	<tr>
+		<td>[dexif/telegram](https://github.com/dexif/telegram)</td>
+		<td align="center">[58](https://packagist.org/packages/dexif/telegram/stats)</td>
+		<td align="center">[21](https://packagist.org/packages/dexif/telegram/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/dexif/telegram/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/dexif-telegram/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/dexif-telegram/tr/)</td>
+	</tr>
+	<tr>
+		<td>[kvothe/spoiler-bbcode](https://github.com/oaklinq/flarum-ext-spoiler-bbcode)</td>
+		<td align="center">[245](https://packagist.org/packages/kvothe/spoiler-bbcode/stats)</td>
+		<td align="center">[20](https://packagist.org/packages/kvothe/spoiler-bbcode/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/kvothe/spoiler-bbcode/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/kvothe-spoiler-bbcode/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/kvothe-spoiler-bbcode/tr/)</td>
+	</tr>
+	<tr>
+		<td>[shriker/flarum-pronouns](https://github.com/shriker/flarum-pronouns)</td>
+		<td align="center">[104](https://packagist.org/packages/shriker/flarum-pronouns/stats)</td>
+		<td align="center">[19](https://packagist.org/packages/shriker/flarum-pronouns/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/shriker/flarum-pronouns/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/shriker-pronouns/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/shriker-pronouns/tr/)</td>
+	</tr>
+	<tr>
+		<td>[minr/flarum-ext-auth-weibo](https://github.com/minr/auth-weibo)</td>
+		<td align="center">[19](https://packagist.org/packages/minr/flarum-ext-auth-weibo/stats)</td>
+		<td align="center">[19](https://packagist.org/packages/minr/flarum-ext-auth-weibo/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/minr/flarum-ext-auth-weibo/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/minr-auth-weibo/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/minr-auth-weibo/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fajuu/flarum-icons](https://github.com/Fajuu/flarum-icons)</td>
+		<td align="center">[181](https://packagist.org/packages/fajuu/flarum-icons/stats)</td>
+		<td align="center">[16](https://packagist.org/packages/fajuu/flarum-icons/stats)</td>
+		<td align="center">[3](https://packagist.org/packages/fajuu/flarum-icons/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/fajuu-icons/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/fajuu-icons/tr/)</td>
+	</tr>
+	<tr>
+		<td>[irony/flarum-ext-bing-wallpaper](https://github.com/892768447/flarum-ext-bing-wallpaper)</td>
+		<td align="center">[23](https://packagist.org/packages/irony/flarum-ext-bing-wallpaper/stats)</td>
+		<td align="center">[15](https://packagist.org/packages/irony/flarum-ext-bing-wallpaper/stats)</td>
+		<td align="center">[7](https://packagist.org/packages/irony/flarum-ext-bing-wallpaper/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/irony-bing-wallpaper/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/irony-bing-wallpaper/tr/)</td>
+	</tr>
+	<tr>
+		<td>[simonxeko/follow-users](https://github.com/simonxeko/follow-users)</td>
+		<td align="center">[14](https://packagist.org/packages/simonxeko/follow-users/stats)</td>
+		<td align="center">[14](https://packagist.org/packages/simonxeko/follow-users/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/simonxeko/follow-users/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/simonxeko-follow-users/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/simonxeko-follow-users/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fajuu/contactbutton](https://github.com/Fajuu/ContactButton)</td>
+		<td align="center">[682](https://packagist.org/packages/fajuu/contactbutton/stats)</td>
+		<td align="center">[13](https://packagist.org/packages/fajuu/contactbutton/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/fajuu/contactbutton/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/fajuu-contactbutton/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/fajuu-contactbutton/tr/)</td>
+	</tr>
+	<tr>
+		<td>[clarkwinkelmann/flarum-ext-post-date](https://github.com/clarkwinkelmann/flarum-ext-post-date)</td>
+		<td align="center">[213](https://packagist.org/packages/clarkwinkelmann/flarum-ext-post-date/stats)</td>
+		<td align="center">[13](https://packagist.org/packages/clarkwinkelmann/flarum-ext-post-date/stats)</td>
+		<td align="center">[2](https://packagist.org/packages/clarkwinkelmann/flarum-ext-post-date/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/clarkwinkelmann-post-date/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/clarkwinkelmann-post-date/tr/)</td>
+	</tr>
+	<tr>
+		<td>[the-turk/flarum-password-strength](https://github.com/the-turk/flarum-password-strength)</td>
+		<td align="center">[13](https://packagist.org/packages/the-turk/flarum-password-strength/stats)</td>
+		<td align="center">[13](https://packagist.org/packages/the-turk/flarum-password-strength/stats)</td>
+		<td align="center">[2](https://packagist.org/packages/the-turk/flarum-password-strength/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/the-turk-password-strength/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/the-turk-password-strength/tr/)</td>
+	</tr>
+	<tr>
+		<td>[flagrow/passport](https://github.com/flagrow/passport)</td>
+		<td align="center">[814](https://packagist.org/packages/flagrow/passport/stats)</td>
+		<td align="center">[12](https://packagist.org/packages/flagrow/passport/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/flagrow/passport/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/flagrow-passport/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/flagrow-passport/tr/)</td>
+	</tr>
+	<tr>
+		<td>[minr/flarum-ext-auth-qq](https://github.com/minr/flarum-ext-auth-qq)</td>
+		<td align="center">[17](https://packagist.org/packages/minr/flarum-ext-auth-qq/stats)</td>
+		<td align="center">[11](https://packagist.org/packages/minr/flarum-ext-auth-qq/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/minr/flarum-ext-auth-qq/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/minr-auth-qq/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/minr-auth-qq/tr/)</td>
+	</tr>
+	<tr>
+		<td>[hiqstd/flarum-ext-close](https://github.com/HiQStd/flarum-ext-close)</td>
+		<td align="center">[110](https://packagist.org/packages/hiqstd/flarum-ext-close/stats)</td>
+		<td align="center">[9](https://packagist.org/packages/hiqstd/flarum-ext-close/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/hiqstd/flarum-ext-close/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/hiqstd-close/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/hiqstd-close/tr/)</td>
+	</tr>
+	<tr>
+		<td>[nikovonlas/flarum-ext-auth-vk](https://github.com/NikoVonLas/flarum-ext-auth-vk)</td>
+		<td align="center">[84](https://packagist.org/packages/nikovonlas/flarum-ext-auth-vk/stats)</td>
+		<td align="center">[8](https://packagist.org/packages/nikovonlas/flarum-ext-auth-vk/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/nikovonlas/flarum-ext-auth-vk/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/nikovonlas-auth-vk/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/nikovonlas-auth-vk/tr/)</td>
+	</tr>
+	<tr>
+		<td>[clarkwinkelmann/flarum-ext-create-user-modal](https://github.com/clarkwinkelmann/flarum-ext-create-user-modal)</td>
+		<td align="center">[8](https://packagist.org/packages/clarkwinkelmann/flarum-ext-create-user-modal/stats)</td>
+		<td align="center">[8](https://packagist.org/packages/clarkwinkelmann/flarum-ext-create-user-modal/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/clarkwinkelmann/flarum-ext-create-user-modal/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/clarkwinkelmann-create-user-modal/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/clarkwinkelmann-create-user-modal/tr/)</td>
+	</tr>
+	<tr>
+		<td>[dem13n/auth-vkontakte](https://github.com/Dem13n/auth-vkontakte)</td>
+		<td align="center">[61](https://packagist.org/packages/dem13n/auth-vkontakte/stats)</td>
+		<td align="center">[7](https://packagist.org/packages/dem13n/auth-vkontakte/stats)</td>
+		<td align="center">[2](https://packagist.org/packages/dem13n/auth-vkontakte/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/dem13n-auth-vkontakte/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/dem13n-auth-vkontakte/tr/)</td>
+	</tr>
+	<tr>
+		<td>[xmugenx/flarum-ext-post-blacklist](https://github.com/xmugenx/flarum-ext-post-blacklist)</td>
+		<td align="center">[58](https://packagist.org/packages/xmugenx/flarum-ext-post-blacklist/stats)</td>
+		<td align="center">[7](https://packagist.org/packages/xmugenx/flarum-ext-post-blacklist/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/xmugenx/flarum-ext-post-blacklist/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/xmugenx-post-blacklist/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/xmugenx-post-blacklist/tr/)</td>
+	</tr>
+	<tr>
+		<td>[migratetoflarum/canonical](https://github.com/migratetoflarum/canonical)</td>
+		<td align="center">[158](https://packagist.org/packages/migratetoflarum/canonical/stats)</td>
+		<td align="center">[6](https://packagist.org/packages/migratetoflarum/canonical/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/migratetoflarum/canonical/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/migratetoflarum-canonical/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/migratetoflarum-canonical/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/open-collective](https://github.com/FriendsOfFlarum/open-collective)</td>
+		<td align="center">[33](https://packagist.org/packages/fof/open-collective/stats)</td>
+		<td align="center">[6](https://packagist.org/packages/fof/open-collective/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/fof/open-collective/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-open-collective/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-open-collective/tr/)</td>
+	</tr>
+	<tr>
+		<td>[simonxeko/preview-discussion](https://github.com/simonxeko/flarum-ext-preview-discussion)</td>
+		<td align="center">[6](https://packagist.org/packages/simonxeko/preview-discussion/stats)</td>
+		<td align="center">[6](https://packagist.org/packages/simonxeko/preview-discussion/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/simonxeko/preview-discussion/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/simonxeko-preview-discussion/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/simonxeko-preview-discussion/tr/)</td>
+	</tr>
+	<tr>
+		<td>[clarkwinkelmann/flarum-ext-passwordless](https://github.com/clarkwinkelmann/flarum-ext-passwordless)</td>
+		<td align="center">[6](https://packagist.org/packages/clarkwinkelmann/flarum-ext-passwordless/stats)</td>
+		<td align="center">[6](https://packagist.org/packages/clarkwinkelmann/flarum-ext-passwordless/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/clarkwinkelmann/flarum-ext-passwordless/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/clarkwinkelmann-passwordless/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/clarkwinkelmann-passwordless/tr/)</td>
+	</tr>
+	<tr>
+		<td>[tituspijean/flarum-ext-auth-ldap](https://github.com/tituspijean/flarum-ext-auth-ldap)</td>
+		<td align="center">[112](https://packagist.org/packages/tituspijean/flarum-ext-auth-ldap/stats)</td>
+		<td align="center">[5](https://packagist.org/packages/tituspijean/flarum-ext-auth-ldap/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/tituspijean/flarum-ext-auth-ldap/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/tituspijean-auth-ldap/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/tituspijean-auth-ldap/tr/)</td>
+	</tr>
+	<tr>
+		<td>[migratetoflarum/vbulletin-redirects](https://github.com/migratetoflarum/vbulletin-redirects)</td>
+		<td align="center">[80](https://packagist.org/packages/migratetoflarum/vbulletin-redirects/stats)</td>
+		<td align="center">[4](https://packagist.org/packages/migratetoflarum/vbulletin-redirects/stats)</td>
+		<td align="center">[4](https://packagist.org/packages/migratetoflarum/vbulletin-redirects/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/migratetoflarum-vbulletin-redirects/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/migratetoflarum-vbulletin-redirects/tr/)</td>
+	</tr>
+	<tr>
+		<td>[irony/flarum-ext-code-insert](https://github.com/892768447/flarum-ext-code-insert)</td>
+		<td align="center">[40](https://packagist.org/packages/irony/flarum-ext-code-insert/stats)</td>
+		<td align="center">[4](https://packagist.org/packages/irony/flarum-ext-code-insert/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/irony/flarum-ext-code-insert/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/irony-code-insert/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/irony-code-insert/tr/)</td>
+	</tr>
+	<tr>
+		<td>[dem13n/auth-mailru](https://github.com/Dem13n/auth-mailru)</td>
+		<td align="center">[22](https://packagist.org/packages/dem13n/auth-mailru/stats)</td>
+		<td align="center">[4](https://packagist.org/packages/dem13n/auth-mailru/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/dem13n/auth-mailru/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/dem13n-auth-mailru/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/dem13n-auth-mailru/tr/)</td>
+	</tr>
+	<tr>
+		<td>[kilowhat/flarum-ext-affiliation-links](https://github.com/kilowhat/flarum-ext-affiliation-links)</td>
+		<td align="center">[15](https://packagist.org/packages/kilowhat/flarum-ext-affiliation-links/stats)</td>
+		<td align="center">[4](https://packagist.org/packages/kilowhat/flarum-ext-affiliation-links/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/kilowhat/flarum-ext-affiliation-links/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/kilowhat-affiliation-links/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/kilowhat-affiliation-links/tr/)</td>
+	</tr>
+	<tr>
+		<td>[giga300/flarum-auth-discord](https://github.com/giga300/flarum-auth-discord)</td>
+		<td align="center">[31](https://packagist.org/packages/giga300/flarum-auth-discord/stats)</td>
+		<td align="center">[3](https://packagist.org/packages/giga300/flarum-auth-discord/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/giga300/flarum-auth-discord/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/giga300-auth-discord/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/giga300-auth-discord/tr/)</td>
+	</tr>
+	<tr>
+		<td>[irony/flarum-ext-google-search](https://github.com/892768447/flarum-ext-google-search)</td>
+		<td align="center">[18](https://packagist.org/packages/irony/flarum-ext-google-search/stats)</td>
+		<td align="center">[3](https://packagist.org/packages/irony/flarum-ext-google-search/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/irony/flarum-ext-google-search/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/irony-google-search/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/irony-google-search/tr/)</td>
+	</tr>
+	<tr>
+		<td>[irony/flarum-ext-webhook](https://github.com/892768447/flarum-ext-webhook)</td>
+		<td align="center">[11](https://packagist.org/packages/irony/flarum-ext-webhook/stats)</td>
+		<td align="center">[3](https://packagist.org/packages/irony/flarum-ext-webhook/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/irony/flarum-ext-webhook/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/irony-webhook/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/irony-webhook/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/amazon-affiliation](https://github.com/FriendsOfFlarum/amazon-affiliation)</td>
+		<td align="center">[69](https://packagist.org/packages/fof/amazon-affiliation/stats)</td>
+		<td align="center">[2](https://packagist.org/packages/fof/amazon-affiliation/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/fof/amazon-affiliation/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-amazon-affiliation/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-amazon-affiliation/tr/)</td>
+	</tr>
+	<tr>
+		<td>[clarkwinkelmann/flarum-ext-email-as-display-name](https://github.com/clarkwinkelmann/flarum-ext-email-as-display-name)</td>
+		<td align="center">[2](https://packagist.org/packages/clarkwinkelmann/flarum-ext-email-as-display-name/stats)</td>
+		<td align="center">[2](https://packagist.org/packages/clarkwinkelmann/flarum-ext-email-as-display-name/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/clarkwinkelmann/flarum-ext-email-as-display-name/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/clarkwinkelmann-email-as-display-name/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/clarkwinkelmann-email-as-display-name/tr/)</td>
+	</tr>
+	<tr>
+		<td>[manelizzard/flarum-ext-notify](https://github.com/manelizzard/flarum-notify)</td>
+		<td align="center">[473](https://packagist.org/packages/manelizzard/flarum-ext-notify/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/manelizzard/flarum-ext-notify/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/manelizzard/flarum-ext-notify/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/manelizzard-notify/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/manelizzard-notify/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/auth-gitlab](https://github.com/FriendsOfFlarum/auth-gitlab)</td>
+		<td align="center">[27](https://packagist.org/packages/fof/auth-gitlab/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/fof/auth-gitlab/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/fof/auth-gitlab/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-auth-gitlab/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-auth-gitlab/tr/)</td>
+	</tr>
+	<tr>
+		<td>[fof/github-sponsors](https://github.com/FriendsOfFlarum/github-sponsors)</td>
+		<td align="center">[6](https://packagist.org/packages/fof/github-sponsors/stats)</td>
+		<td align="center">[1](https://packagist.org/packages/fof/github-sponsors/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/fof/github-sponsors/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/friends-of-flarum/tr/fof-github-sponsors/svg-badge.svg)](https://weblate.rob006.net/projects/friends-of-flarum/fof-github-sponsors/tr/)</td>
+	</tr>
+	<tr>
+		<td>[migratetoflarum/itemlist-order](https://github.com/migratetoflarum/itemlist-order)</td>
+		<td align="center">[77](https://packagist.org/packages/migratetoflarum/itemlist-order/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/migratetoflarum/itemlist-order/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/migratetoflarum/itemlist-order/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/migratetoflarum-itemlist-order/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/migratetoflarum-itemlist-order/tr/)</td>
+	</tr>
+	<tr>
+		<td>[clarkwinkelmann/flarum-ext-carving-contest](https://github.com/clarkwinkelmann/flarum-ext-carving-contest)</td>
+		<td align="center">[7](https://packagist.org/packages/clarkwinkelmann/flarum-ext-carving-contest/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/clarkwinkelmann/flarum-ext-carving-contest/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/clarkwinkelmann/flarum-ext-carving-contest/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/clarkwinkelmann-carving-contest/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/clarkwinkelmann-carving-contest/tr/)</td>
+	</tr>
+	<tr>
+		<td>[dem13n/auth-odnoklassniki](https://github.com/Dem13n/auth-odnoklassniki)</td>
+		<td align="center">[6](https://packagist.org/packages/dem13n/auth-odnoklassniki/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/dem13n/auth-odnoklassniki/stats)</td>
+		<td align="center">[0](https://packagist.org/packages/dem13n/auth-odnoklassniki/stats)</td>
+		<td>[![Translation status](https://weblate.rob006.net/widgets/flarum-extensions/tr/dem13n-auth-odnoklassniki/svg-badge.svg)](https://weblate.rob006.net/projects/flarum-extensions/dem13n-auth-odnoklassniki/tr/)</td>
+	</tr>
+</tbody>
+</table>
